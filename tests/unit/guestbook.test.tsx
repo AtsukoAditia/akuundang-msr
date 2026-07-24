@@ -4,13 +4,17 @@ import GuestBook from "@/components/invitation/GuestBook";
 
 vi.mock("motion/react", () => {
   const React = require("react");
+  const stripMotionProps = (p: Record<string, unknown>) => {
+    const { initial, animate, exit, variants, transition, whileInView, viewport, ...rest } = p;
+    return rest;
+  };
   return {
     motion: new Proxy(
       {},
       {
         get: (_: unknown, tag: string) =>
-          React.forwardRef(({ children, ...props }: Record<string, unknown>, ref: unknown) =>
-            React.createElement(tag, { ...props, ref }, children)
+          React.forwardRef((props: Record<string, unknown>, ref: unknown) =>
+            React.createElement(tag, { ...stripMotionProps(props), ref }, props.children)
           ),
       }
     ),

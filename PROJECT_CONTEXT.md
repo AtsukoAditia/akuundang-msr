@@ -56,7 +56,7 @@ Pengunjung
 - Deployment standar Vercel, bukan static export.
 - Nama aplikasi selalu AdaUndangan.
 
-## Keputusan arsitektur (sprint 1)
+## Keputusan arsitektur (sprint 1+2)
 
 - **Repository pattern** untuk data access: `InvitationRepository` interface dengan `DemoInvitationRepository` (demo mode) dan `SheetsInvitationRepository` (Google Sheets). Dipilih `DEMO_MODE` env untuk switching.
 - **Demo guestbook** disimpan di `src/data/demo-guestbook.ts` sebagai array lokal, bukan di Google Sheets.
@@ -69,6 +69,11 @@ Pengunjung
 - **Galeri** menggunakan 3-column grid (responsive) dengan lightbox modal.
 - **Countdown** menggunakan `useMemo` untuk target date agar tidak trigger re-render loop.
 - **Honeypot field** bernama `website` di form RSVP, hidden dari user tapi diisi bot.
-- **Tailwind custom colors**: `burgundy`, `gold`, `ivory` ditambahkan di `tailwind.config.ts`.
-- **Font**: Playfair Display (display) + Lato (body) via Google Fonts di layout.tsx.
+- **Tailwind custom colors**: `burgundy`, `gold`, `ivory` menggunakan CSS variable dengan RGB values untuk theme injection.
+- **Font**: Cormorant (display) + Inter (body) via `next/font/google`.
 - **Vitest** dipilih sebagai test runner (bukan Jest) karena kompatibel dengan Next.js 15.
+- **Animation**: `motion/react` (Framer Motion rebranded) untuk scroll reveal, stagger, flip card countdown.
+- **6 theme palettes** di `src/config/themes.ts`: elegant, modern-minimalist, romantic-floral, luxury-gold, rustic-natural, bold-contemporary. Theme injected via `<style>` tag di layout, mengubah primary/accent/bg RGB variables.
+- **Theme selection** per-invitation via `theme` field di `InvitationConfig`, dipilih di landing page dan diterapkan via CSS custom properties.
+- **Playwright E2E** sudah di-setup (`playwright.config.ts`) tapi belum aktif (future enhancement).
+- **Service deployment**: systemd service `adaundangan.service` + nginx reverse proxy, port 20130, domain `adaundangan.atsukoaditia.my.id`.

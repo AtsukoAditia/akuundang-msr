@@ -74,7 +74,7 @@ CLINE wajib memperbarui checklist ini.
 
 ## 7. Test dan Build
 
-- [x] Unit test (36 tests, 4 files)
+- [x] Unit test (73 tests, 12 files)
 - [ ] Component test (future enhancement)
 - [ ] API test (future enhancement)
 - [ ] E2E bila stabil (future enhancement)
