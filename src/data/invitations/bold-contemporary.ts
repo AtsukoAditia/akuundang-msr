@@ -10,7 +10,7 @@ const config: InvitationConfig = {
     title: "Maya & Kai — Bold Contemporary Wedding",
     description:
       "You're invited to celebrate the wedding of Maya & Kai. A bold, vibrant contemporary wedding invitation.",
-    ogImage: `${BASE}/og-image.jpg`,
+    ogImage: `${BASE}/og-image.svg`,
   },
 
   couple: {
@@ -23,7 +23,7 @@ const config: InvitationConfig = {
       role: "bride",
       isFirstChild: true,
       childOrder: "putri pertama",
-      photoUrl: `${BASE}/bride.jpg`,
+      photoUrl: `${BASE}/bride.svg`,
     },
     groom: {
       name: "Kai Pratama Wijaya",
@@ -34,12 +34,12 @@ const config: InvitationConfig = {
       role: "groom",
       isFirstChild: false,
       childOrder: "putra kedua",
-      photoUrl: `${BASE}/groom.jpg`,
+      photoUrl: `${BASE}/groom.svg`,
     },
   },
 
   hero: {
-    backgroundImage: `${BASE}/hero-bg.jpg`,
+    backgroundImage: `${BASE}/hero-bg.svg`,
     backgroundGradient:
       "linear-gradient(135deg, rgba(255,111,97,0.85) 0%, rgba(0,168,168,0.75) 50%, rgba(255,200,0,0.65) 100%)",
   },
@@ -87,57 +87,57 @@ const config: InvitationConfig = {
       title: "First Meet at a Coffee Shop",
       description:
         "Maya dan Kai pertama kali bertemu di sebuah coffee shop di Kemang. Kai memesan flat white, Maya memesan matcha latte — dan sisanya adalah sejarah.",
-      imageUrl: `${BASE}/story-1.jpg`,
+      imageUrl: `${BASE}/story-1.svg`,
     },
     {
       date: "Desember 2022",
       title: "Traveling Together",
       description:
         "Petualangan pertama kami bersama ke Bali. Sunset di Uluwatu menjadi saksi bahwa kami ingin menghabiskan setiap senja bersama.",
-      imageUrl: `${BASE}/story-2.jpg`,
+      imageUrl: `${BASE}/story-2.svg`,
     },
     {
       date: "Agustus 2026",
       title: "The Proposal",
       description:
         "Di atas rooftop yang sama dengan tempat kami akan menikah, Kai melamar Maya di bawah langit Jakarta yang penuh bintang kota.",
-      imageUrl: `${BASE}/story-3.jpg`,
+      imageUrl: `${BASE}/story-3.svg`,
     },
   ],
 
   gallery: [
     {
-      src: `${BASE}/gallery-1.jpg`,
+      src: `${BASE}/gallery-1.svg`,
       alt: "Maya & Kai — Pre-wedding di rooftop",
       width: 800,
       height: 1200,
     },
     {
-      src: `${BASE}/gallery-2.jpg`,
+      src: `${BASE}/gallery-2.svg`,
       alt: "Maya & Kai — Potret di taman kota",
       width: 800,
       height: 600,
     },
     {
-      src: `${BASE}/gallery-3.jpg`,
+      src: `${BASE}/gallery-3.svg`,
       alt: "Maya & Kai — Candid tertawa bersama",
       width: 800,
       height: 1000,
     },
     {
-      src: `${BASE}/gallery-4.jpg`,
+      src: `${BASE}/gallery-4.svg`,
       alt: "Maya & Kai — Silhouette saat golden hour",
       width: 800,
       height: 600,
     },
     {
-      src: `${BASE}/gallery-5.jpg`,
+      src: `${BASE}/gallery-5.svg`,
       alt: "Maya & Kai — Detail cincin dan bouquet",
       width: 800,
       height: 800,
     },
     {
-      src: `${BASE}/gallery-6.jpg`,
+      src: `${BASE}/gallery-6.svg`,
       alt: "Maya & Kai — Berjalan bersama di garden",
       width: 800,
       height: 1200,

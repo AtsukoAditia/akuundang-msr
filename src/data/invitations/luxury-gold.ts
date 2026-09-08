@@ -9,7 +9,7 @@ const luxuryGold: InvitationConfig = {
     title: "Pernikahan Victoria & Alexander — AdaUndangan",
     description:
       "Dengan penuh kebahagiaan, kami mengundang Anda untuk hadir dan merayakan momen istimewa pernikahan kami.",
-    ogImage: "/images/invitations/luxury-gold/og-image.jpg",
+    ogImage: "/images/invitations/luxury-gold/og-image.svg",
     noIndex: false,
   },
 
@@ -20,7 +20,7 @@ const luxuryGold: InvitationConfig = {
       fatherName: "Richard Wijaya",
       motherName: "Catherine Halim",
       childOrder: "putra kedua",
-      photoUrl: "/images/invitations/luxury-gold/groom.jpg",
+      photoUrl: "/images/invitations/luxury-gold/groom.svg",
       instagramHandle: "alexander.wijaya",
       role: "groom",
     },
@@ -30,14 +30,14 @@ const luxuryGold: InvitationConfig = {
       fatherName: "Jonathan Kusuma",
       motherName: "Elisabeth Tanoto",
       childOrder: "putri pertama",
-      photoUrl: "/images/invitations/luxury-gold/bride.jpg",
+      photoUrl: "/images/invitations/luxury-gold/bride.svg",
       instagramHandle: "victoria.kusuma",
       role: "bride",
     },
   },
 
   hero: {
-    backgroundImage: "/images/invitations/luxury-gold/hero.jpg",
+    backgroundImage: "/images/invitations/luxury-gold/hero.svg",
   },
 
   quote: {
@@ -111,37 +111,37 @@ const luxuryGold: InvitationConfig = {
 
   gallery: [
     {
-      src: "/images/invitations/luxury-gold/gallery-1.jpg",
+      src: "/images/invitations/luxury-gold/gallery-1.svg",
       alt: "Victoria & Alexander — Pre-wedding di taman bunga",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/luxury-gold/gallery-2.jpg",
+      src: "/images/invitations/luxury-gold/gallery-2.svg",
       alt: "Victoria & Alexander — Pre-wedding di ballroom",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/luxury-gold/gallery-3.jpg",
+      src: "/images/invitations/luxury-gold/gallery-3.svg",
       alt: "Victoria & Alexander — Foto bersama di gazebo emas",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/luxury-gold/gallery-4.jpg",
+      src: "/images/invitations/luxury-gold/gallery-4.svg",
       alt: "Momen pertunangan di Lake Como, Italia",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/luxury-gold/gallery-5.jpg",
+      src: "/images/invitations/luxury-gold/gallery-5.svg",
       alt: "Victoria & Alexander — Pre-wedding di rooftop kota",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/luxury-gold/gallery-6.jpg",
+      src: "/images/invitations/luxury-gold/gallery-6.svg",
       alt: "Close-up cincin berlian pertunangan",
       width: 800,
       height: 600,

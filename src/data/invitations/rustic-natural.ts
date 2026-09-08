@@ -9,7 +9,7 @@ const rusticNatural: InvitationConfig = {
     title: "Pernikahan Emma & Ryan — AdaUndangan",
     description:
       "Kami mengundang Anda untuk bersama kami merayakan hari bahagia pernikahan kami di tengah alam yang asri.",
-    ogImage: "/images/invitations/rustic-natural/og-image.jpg",
+    ogImage: "/images/invitations/rustic-natural/og-image.svg",
     noIndex: false,
   },
 
@@ -20,7 +20,7 @@ const rusticNatural: InvitationConfig = {
       fatherName: "Bambang Pratama",
       motherName: "Endang Lestari",
       childOrder: "putra kedua",
-      photoUrl: "/images/invitations/rustic-natural/groom.jpg",
+      photoUrl: "/images/invitations/rustic-natural/groom.svg",
       instagramHandle: "ryan.ardiansyah",
       role: "groom",
     },
@@ -30,14 +30,14 @@ const rusticNatural: InvitationConfig = {
       fatherName: "Ahmad Nuraini",
       motherName: "Fatimah Zahra",
       childOrder: "putri pertama",
-      photoUrl: "/images/invitations/rustic-natural/bride.jpg",
+      photoUrl: "/images/invitations/rustic-natural/bride.svg",
       instagramHandle: "emma.keisha",
       role: "bride",
     },
   },
 
   hero: {
-    backgroundImage: "/images/invitations/rustic-natural/hero.jpg",
+    backgroundImage: "/images/invitations/rustic-natural/hero.svg",
   },
 
   quote: {
@@ -111,37 +111,37 @@ const rusticNatural: InvitationConfig = {
 
   gallery: [
     {
-      src: "/images/invitations/rustic-natural/gallery-1.jpg",
+      src: "/images/invitations/rustic-natural/gallery-1.svg",
       alt: "Emma dan Ryan di area taman terbuka",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/rustic-natural/gallery-2.jpg",
+      src: "/images/invitations/rustic-natural/gallery-2.svg",
       alt: "Foto pra-nikah di hutan pinus",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/rustic-natural/gallery-3.jpg",
+      src: "/images/invitations/rustic-natural/gallery-3.svg",
       alt: "Momen romantis di tepi danau",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/rustic-natural/gallery-4.jpg",
+      src: "/images/invitations/rustic-natural/gallery-4.svg",
       alt: "Foto bersama di area barn kayu",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/rustic-natural/gallery-5.jpg",
+      src: "/images/invitations/rustic-natural/gallery-5.svg",
       alt: "Momen lamaran di kebun teh",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/rustic-natural/gallery-6.jpg",
+      src: "/images/invitations/rustic-natural/gallery-6.svg",
       alt: "Close-up cincin pertunangan dengan latar bunga kering",
       width: 800,
       height: 600,

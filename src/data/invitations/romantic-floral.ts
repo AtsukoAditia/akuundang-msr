@@ -9,7 +9,7 @@ const romanticFloral: InvitationConfig = {
     title: "Pernikahan Bella & David — AdaUndangan",
     description:
       "Kami mengundang Anda untuk bersama kami merayakan hari bahagia pernikahan kami di tengah keindahan taman bunga.",
-    ogImage: "/images/invitations/romantic-floral/og-image.jpg",
+    ogImage: "/images/invitations/romantic-floral/og-image.svg",
     noIndex: false,
   },
 
@@ -20,7 +20,7 @@ const romanticFloral: InvitationConfig = {
       fatherName: "Pratama Wijaya",
       motherName: "Lestari Handayani",
       childOrder: "putra kedua",
-      photoUrl: "/images/invitations/romantic-floral/groom.jpg",
+      photoUrl: "/images/invitations/romantic-floral/groom.svg",
       instagramHandle: "david.arjuna",
       role: "groom",
     },
@@ -30,14 +30,14 @@ const romanticFloral: InvitationConfig = {
       fatherName: "Kusuma Wardhana",
       motherName: "Anindya Putri",
       childOrder: "putri pertama",
-      photoUrl: "/images/invitations/romantic-floral/bride.jpg",
+      photoUrl: "/images/invitations/romantic-floral/bride.svg",
       instagramHandle: "bella.anindya",
       role: "bride",
     },
   },
 
   hero: {
-    backgroundImage: "/images/invitations/romantic-floral/hero.jpg",
+    backgroundImage: "/images/invitations/romantic-floral/hero.svg",
   },
 
   quote: {
@@ -109,37 +109,37 @@ const romanticFloral: InvitationConfig = {
 
   gallery: [
     {
-      src: "/images/invitations/romantic-floral/gallery-1.jpg",
+      src: "/images/invitations/romantic-floral/gallery-1.svg",
       alt: "Bella dan David di taman bunga mawar",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/romantic-floral/gallery-2.jpg",
+      src: "/images/invitations/romantic-floral/gallery-2.svg",
       alt: "Foto pra-nikah di kebun lavender",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/romantic-floral/gallery-3.jpg",
+      src: "/images/invitations/romantic-floral/gallery-3.svg",
       alt: "Momen romantis saat sunset di taman",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/romantic-floral/gallery-4.jpg",
+      src: "/images/invitations/romantic-floral/gallery-4.svg",
       alt: "Bella dengan buket bunga peony",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/romantic-floral/gallery-5.jpg",
+      src: "/images/invitations/romantic-floral/gallery-5.svg",
       alt: "David dan Bella berjalan di lorong bunga",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/romantic-floral/gallery-6.jpg",
+      src: "/images/invitations/romantic-floral/gallery-6.svg",
       alt: "Close-up cincin pertunangan di atas kelopak bunga",
       width: 800,
       height: 600,

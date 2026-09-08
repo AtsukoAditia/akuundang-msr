@@ -9,7 +9,7 @@ const modernMinimalist: InvitationConfig = {
     title: "Alex & Jordan — Modern Minimalist Wedding",
     description:
       "Join us in celebrating the union of Alex & Jordan. A modern minimalist wedding invitation.",
-    ogImage: "/images/invitations/modern-minimalist/og.jpg",
+    ogImage: "/images/invitations/modern-minimalist/og.svg",
     noIndex: false,
   },
 
@@ -20,7 +20,7 @@ const modernMinimalist: InvitationConfig = {
       fatherName: "James Mitchell",
       motherName: "Eleanor Mitchell",
       childOrder: "first son",
-      photoUrl: "/images/invitations/modern-minimalist/groom.jpg",
+      photoUrl: "/images/invitations/modern-minimalist/groom.svg",
       instagramHandle: "alex.mitchell",
       role: "groom",
     },
@@ -30,14 +30,14 @@ const modernMinimalist: InvitationConfig = {
       fatherName: "William Bennett",
       motherName: "Catherine Bennett",
       childOrder: "second daughter",
-      photoUrl: "/images/invitations/modern-minimalist/bride.jpg",
+      photoUrl: "/images/invitations/modern-minimalist/bride.svg",
       instagramHandle: "jordan.bennett",
       role: "bride",
     },
   },
 
   hero: {
-    backgroundImage: "/images/invitations/modern-minimalist/hero.jpg",
+    backgroundImage: "/images/invitations/modern-minimalist/hero.svg",
   },
 
   quote: {
@@ -108,37 +108,37 @@ const modernMinimalist: InvitationConfig = {
 
   gallery: [
     {
-      src: "/images/invitations/modern-minimalist/gallery-1.jpg",
+      src: "/images/invitations/modern-minimalist/gallery-1.svg",
       alt: "Alex and Jordan — minimalist portrait in black and white",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/modern-minimalist/gallery-2.jpg",
+      src: "/images/invitations/modern-minimalist/gallery-2.svg",
       alt: "Pre-wedding shoot at a modern architecture venue",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/modern-minimalist/gallery-3.jpg",
+      src: "/images/invitations/modern-minimalist/gallery-3.svg",
       alt: "Couple walking through a clean geometric corridor",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/modern-minimalist/gallery-4.jpg",
+      src: "/images/invitations/modern-minimalist/gallery-4.svg",
       alt: "Close-up of hands during the proposal moment",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/modern-minimalist/gallery-5.jpg",
+      src: "/images/invitations/modern-minimalist/gallery-5.svg",
       alt: "Alex and Jordan laughing together in natural light",
       width: 800,
       height: 600,
     },
     {
-      src: "/images/invitations/modern-minimalist/gallery-6.jpg",
+      src: "/images/invitations/modern-minimalist/gallery-6.svg",
       alt: "Silhouette shot against a minimalist white backdrop",
       width: 800,
       height: 600,
