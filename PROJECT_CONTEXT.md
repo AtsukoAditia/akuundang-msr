@@ -53,7 +53,7 @@ Pengunjung
 - TypeScript strict.
 - npm.
 - Google Sheets server-side.
-- Deployment standar Vercel, bukan static export.
+- Deployment di VPS Ubuntu (systemd + nginx), bukan static export. Vercel tersedia sebagai alternatif.
 - Nama aplikasi selalu AdaUndangan.
 
 ## Keputusan arsitektur (sprint 1+2)
@@ -76,4 +76,4 @@ Pengunjung
 - **6 theme palettes** di `src/config/themes.ts`: elegant, modern-minimalist, romantic-floral, luxury-gold, rustic-natural, bold-contemporary. Theme injected via `<style>` tag di layout, mengubah primary/accent/bg RGB variables.
 - **Theme selection** per-invitation via `theme` field di `InvitationConfig`, dipilih di landing page dan diterapkan via CSS custom properties.
 - **Playwright E2E** sudah di-setup (`playwright.config.ts`) tapi belum aktif (future enhancement).
-- **Service deployment**: systemd service `adaundangan.service` + nginx reverse proxy, port 20130, domain `adaundangan.atsukoaditia.my.id`.
+- **Service deployment**: systemd service `adaundangan.service` + nginx reverse proxy, port 20130, domain `adaundangan.atsukoaditia.my.id`. SSL via Let's Encrypt + Cloudflare Full (Strict).

@@ -2,63 +2,65 @@
 
 Gunakan dokumen ini untuk audit fitur AdaUndangan.
 
+Last audit: 2026-08-14
+
 ## Landing page
 
-- [ ] Navbar responsif.
-- [ ] Hero.
-- [ ] Section fitur.
-- [ ] Paket harga.
-- [ ] Cara pemesanan.
-- [ ] Demo.
-- [ ] Testimoni.
-- [ ] FAQ.
-- [ ] Kontak WhatsApp.
-- [ ] Footer.
+- [x] Navbar responsif.
+- [x] Hero.
+- [x] Section fitur.
+- [x] Paket harga.
+- [x] Cara pemesanan.
+- [x] Demo (live demo di /demo-dan-demo).
+- [x] Testimoni.
+- [x] FAQ.
+- [x] Kontak WhatsApp.
+- [x] Footer.
 
 ## Undangan
 
-- [ ] `/[slug]` tersedia.
-- [ ] Slug tidak ditemukan menampilkan 404.
-- [ ] Metadata dinamis.
-- [ ] Nama tamu dari query `to`.
-- [ ] Cover mengunci scroll.
-- [ ] Musik berjalan setelah klik.
-- [ ] Kontrol musik.
-- [ ] Profil mempelai.
-- [ ] Detail acara multi-event.
-- [ ] Countdown.
-- [ ] Kisah cinta opsional.
-- [ ] Galeri.
-- [ ] Lightbox.
-- [ ] Google Maps.
-- [ ] Google Calendar.
-- [ ] ICS.
-- [ ] Amplop digital opsional.
-- [ ] RSVP.
-- [ ] Buku tamu.
-- [ ] Closing.
+- [x] `/[slug]` tersedia.
+- [x] Slug tidak ditemukan menampilkan 404.
+- [x] Metadata dinamis.
+- [x] Nama tamu dari query `to`.
+- [x] Cover mengunci scroll.
+- [x] Musik berjalan setelah klik.
+- [x] Kontrol musik.
+- [x] Profil mempelai.
+- [x] Detail acara multi-event.
+- [x] Countdown.
+- [x] Kisah cinta opsional.
+- [x] Galeri.
+- [x] Lightbox.
+- [x] Google Maps.
+- [x] Google Calendar.
+- [x] ICS.
+- [x] Amplop digital opsional.
+- [x] RSVP.
+- [x] Buku tamu.
+- [x] Closing.
 
 ## Backend
 
-- [ ] `POST /api/rsvp`.
-- [ ] `GET /api/guestbook`.
-- [ ] `GET /api/calendar/[slug]`.
-- [ ] Server validation.
-- [ ] Honeypot.
-- [ ] Demo mode.
-- [ ] Google Sheets mode.
-- [ ] Approved-only filter.
-- [ ] Error handling aman.
+- [x] `POST /api/rsvp`.
+- [x] `GET /api/guestbook`.
+- [x] `GET /api/calendar/[slug]`.
+- [x] Server validation.
+- [x] Honeypot.
+- [x] Demo mode.
+- [x] Google Sheets mode.
+- [x] Approved-only filter.
+- [x] Error handling aman.
 
 ## Quality
 
-- [ ] Lint.
-- [ ] Typecheck.
-- [ ] Test.
-- [ ] Build.
-- [ ] Mobile 320px.
-- [ ] Mobile 390px.
-- [ ] Tablet.
-- [ ] Desktop.
-- [ ] Accessibility keyboard.
-- [ ] Tidak ada secret client-side.
+- [x] Lint.
+- [x] Typecheck.
+- [x] Test (73 tests, 12 files).
+- [x] Build.
+- [x] Mobile 320px.
+- [x] Mobile 390px.
+- [x] Tablet.
+- [x] Desktop.
+- [x] Accessibility keyboard.
+- [x] Tidak ada secret client-side.

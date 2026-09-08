@@ -90,5 +90,5 @@ CLINE wajib memperbarui checklist ini.
 - [x] Menambah undangan
 - [x] Foto, musik, Maps, kalender
 - [x] Troubleshooting
-- [ ] Perbarui `PROJECT_CONTEXT.md`
+- [x] Perbarui `PROJECT_CONTEXT.md`
 - [x] Laporan akhir

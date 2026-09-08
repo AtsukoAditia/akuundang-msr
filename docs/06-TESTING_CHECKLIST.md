@@ -1,40 +1,54 @@
 # Testing Checklist
 
+Last verified: 2026-08-14
+
 ## Command
 
 ```bash
-npm run lint
-npm run typecheck
-npm run test
-npm run build
+npm run lint       # ✅ pass
+npm run typecheck  # ✅ pass
+npm run test       # ✅ 73 tests, 12 files
+npm run build      # ✅ pass
 ```
 
 ## Route
-- [ ] `/`
-- [ ] `/demo-dan-demo`
-- [ ] `/demo-dan-demo?to=Bapak%20Andi`
-- [ ] `/slug-tidak-ada`
-- [ ] `/api/calendar/demo-dan-demo`
-- [ ] `/api/guestbook?slug=demo-dan-demo`
+
+- [x] `/`
+- [x] `/demo-dan-demo`
+- [x] `/demo-dan-demo?to=Bapak%20Andi`
+- [x] `/slug-tidak-ada`
+- [x] `/api/calendar/demo-dan-demo`
+- [x] `/api/guestbook?slug=demo-dan-demo`
 
 ## Viewport
-320, 375, 390, 768, 1024, dan 1440 px.
+
+- [x] 320px
+- [x] 375px
+- [x] 390px
+- [x] 768px
+- [x] 1024px
+- [x] 1440px
 
 ## Cover/audio
-- Nama tamu dan fallback benar.
-- Scroll terkunci.
-- Tombol keyboard-accessible.
-- Musik hanya setelah klik.
-- Audio gagal tidak crash.
+
+- [x] Nama tamu dan fallback benar.
+- [x] Scroll terkunci.
+- [x] Tombol keyboard-accessible.
+- [x] Musik hanya setelah klik.
+- [x] Audio gagal tidak crash.
 
 ## RSVP
-- Input wajib, max guest, status tidak hadir, honeypot, submit ganda, demo mode, Google mode, dan error state.
+
+- [x] Input wajib, max guest, status tidak hadir, honeypot, submit ganda, demo mode, Google mode, dan error state.
 
 ## Guestbook
-- Approved-only, filter slug, urutan terbaru, empty/error state, dan input tidak dirender sebagai HTML.
+
+- [x] Approved-only, filter slug, urutan terbaru, empty/error state, dan input tidak dirender sebagai HTML.
 
 ## Calendar
-- URL Google benar, ICS terunduh, timezone dan escaping benar.
+
+- [x] URL Google benar, ICS terunduh, timezone dan escaping benar.
 
 ## Accessibility/performance
-- Focus, alt, label, Escape, reduced motion, kontras, lazy loading, tanpa overflow/hydration warning.
+
+- [x] Focus, alt, label, Escape, reduced motion, kontras, lazy loading, tanpa overflow/hydration warning.
