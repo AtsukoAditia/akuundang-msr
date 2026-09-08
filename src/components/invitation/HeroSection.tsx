@@ -4,7 +4,7 @@ import { InvitationConfig } from "@/types/invitation";
 import { format } from "date-fns";
 import { id as localeId } from "date-fns/locale";
 import { motion, useScroll, useTransform } from "motion/react";
-import { Calendar, Heart, MapPin } from "lucide-react";
+import { Calendar, MapPin } from "lucide-react";
 import { useRef } from "react";
 
 interface Props {
@@ -14,8 +14,8 @@ interface Props {
 function FloatingParticle({ delay, x }: { delay: number; x: string }) {
   return (
     <motion.div
-      className="absolute w-1 h-1 rounded-full bg-gold/30"
-      style={{ left: x, top: "30%" }}
+      className="absolute w-1 h-1 rounded-full"
+      style={{ left: x, top: "30%", background: "rgb(var(--theme-accent-rgb))" }}
       animate={{ y: [0, -50, 0], opacity: [0.2, 0.6, 0.2], scale: [1, 1.8, 1] }}
       transition={{ duration: 4 + delay, repeat: Infinity, ease: "easeInOut", delay }}
     />
@@ -47,8 +47,13 @@ export default function HeroSection({ config }: Props) {
         }}
       />
 
-      {/* Gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-burgundy/80 via-burgundy/60 to-burgundy/80" />
+      {/* Gradient overlay — richer */}
+      <div
+        className="absolute inset-0"
+        style={{
+          background: "linear-gradient(to bottom, rgba(var(--theme-primary-rgb), 0.85) 0%, rgba(var(--theme-primary-rgb), 0.65) 50%, rgba(var(--theme-primary-rgb), 0.85) 100%)",
+        }}
+      />
       <div className="absolute inset-0 bg-noise-texture opacity-[0.03]" />
 
       {/* Floating particles */}
@@ -57,7 +62,10 @@ export default function HeroSection({ config }: Props) {
       ))}
 
       {/* Content */}
-      <motion.div style={{ opacity }} className="relative z-10 flex min-h-[85vh] flex-col items-center justify-center gap-5 p-8 text-center">
+      <motion.div
+        style={{ opacity }}
+        className="relative z-10 flex min-h-[85vh] flex-col items-center justify-center gap-5 p-8 text-center"
+      >
         {/* Top ornament */}
         <motion.div
           className="flex items-center gap-3"
@@ -66,15 +74,29 @@ export default function HeroSection({ config }: Props) {
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <div className="h-px w-12 bg-gradient-to-r from-transparent to-gold" />
-          <Heart className="h-4 w-4 text-gold fill-gold animate-heartbeat" />
-          <div className="h-px w-12 bg-gradient-to-l from-transparent to-gold" />
+          <div
+            className="h-px w-12"
+            style={{
+              background: "linear-gradient(to right, transparent, rgb(var(--theme-accent-rgb)))",
+            }}
+          />
+          <div
+            className="w-1.5 h-1.5 rounded-full"
+            style={{ background: "rgb(var(--theme-accent-rgb))" }}
+          />
+          <div
+            className="h-px w-12"
+            style={{
+              background: "linear-gradient(to left, transparent, rgb(var(--theme-accent-rgb)))",
+            }}
+          />
         </motion.div>
 
         <motion.p
-          className="text-xs uppercase tracking-[0.4em] text-gold/80"
+          className="text-xs uppercase tracking-[0.4em]"
+          style={{ color: "rgb(var(--theme-accent-rgb))", opacity: 0.85 }}
           initial={{ opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          whileInView={{ opacity: 0.85, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.4 }}
         >
@@ -93,13 +115,17 @@ export default function HeroSection({ config }: Props) {
 
         {eventDate && (
           <motion.div
-            className="flex items-center gap-2 text-ivory/80"
+            className="flex items-center gap-2"
+            style={{ color: "rgb(var(--theme-bg-rgb))", opacity: 0.75 }}
             initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            whileInView={{ opacity: 0.75, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.9 }}
           >
-            <Calendar className="h-4 w-4 text-gold/70" />
+            <Calendar
+              className="h-4 w-4"
+              style={{ color: "rgb(var(--theme-accent-rgb))", opacity: 0.7 }}
+            />
             <p className="text-sm tracking-widest">
               {format(eventDate, "EEEE, dd MMMM yyyy", { locale: localeId })}
             </p>
@@ -108,13 +134,17 @@ export default function HeroSection({ config }: Props) {
 
         {primaryEvent && (
           <motion.div
-            className="flex items-center gap-2 text-ivory/60"
+            className="flex items-center gap-2"
+            style={{ color: "rgb(var(--theme-bg-rgb))", opacity: 0.55 }}
             initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            whileInView={{ opacity: 0.55, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 1.1 }}
           >
-            <MapPin className="h-3.5 w-3.5 text-gold/50" />
+            <MapPin
+              className="h-3.5 w-3.5"
+              style={{ color: "rgb(var(--theme-accent-rgb))", opacity: 0.5 }}
+            />
             <p className="text-sm">{primaryEvent.venue}</p>
           </motion.div>
         )}
@@ -125,9 +155,13 @@ export default function HeroSection({ config }: Props) {
           animate={{ y: [0, 8, 0] }}
           transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
         >
-          <div className="w-5 h-8 rounded-full border-2 border-gold/40 flex justify-center pt-1.5">
+          <div
+            className="w-5 h-8 rounded-full border-2 flex justify-center pt-1.5"
+            style={{ borderColor: "rgba(var(--theme-accent-rgb), 0.4)" }}
+          >
             <motion.div
-              className="w-1 h-1.5 rounded-full bg-gold/60"
+              className="w-1 h-1.5 rounded-full"
+              style={{ background: "rgb(var(--theme-accent-rgb))" }}
               animate={{ y: [0, 8, 0], opacity: [1, 0, 1] }}
               transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
             />
@@ -136,7 +170,12 @@ export default function HeroSection({ config }: Props) {
       </motion.div>
 
       {/* Bottom gradient fade */}
-      <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-ivory to-transparent" />
+      <div
+        className="absolute bottom-0 left-0 right-0 h-24"
+        style={{
+          background: "linear-gradient(to top, rgb(var(--theme-bg-rgb)), transparent)",
+        }}
+      />
     </section>
   );
 }
