@@ -2,6 +2,7 @@ export interface Feature {
   icon: string;
   title: string;
   description: string;
+  badge?: 'NEW' | 'POPULER';
 }
 
 export interface Package {
@@ -28,18 +29,19 @@ export interface OrderStep {
   description: string;
 }
 
+export { WHATSAPP_LINK } from './site';
+
 export const features: Feature[] = [
   {
     icon: "Heart",
     title: "Desain Elegan",
-    description:
-      "Tema romantis, premium, dan mobile-first yang memukau di semua perangkat.",
+    description: "Tema romantis, premium, dan mobile-first yang memukau di semua perangkat.",
+    badge: "POPULER",
   },
   {
     icon: "UserCheck",
     title: "Nama Tamu Personal",
-    description:
-      "Sapa setiap tamu dengan namanya melalui satu tautan personal.",
+    description: "Sapa setiap tamu dengan namanya melalui satu tautan personal.",
   },
   {
     icon: "Music",
@@ -59,8 +61,7 @@ export const features: Feature[] = [
   {
     icon: "MessageSquare",
     title: "RSVP & Buku Tamu",
-    description:
-      "Konfirmasi kehadiran dan ucapan tersimpan rapi di Google Spreadsheet.",
+    description: "Konfirmasi kehadiran dan ucapan tersimpan rapi di Google Spreadsheet.",
   },
   {
     icon: "Images",
@@ -131,8 +132,7 @@ export const orderSteps: OrderStep[] = [
   {
     step: 2,
     title: "Kirim Data",
-    description:
-      "Lengkapi data mempelai, acara, foto, dan musik melalui WhatsApp.",
+    description: "Lengkapi data mempelai, acara, foto, dan musik melalui WhatsApp.",
   },
   {
     step: 3,
@@ -150,20 +150,17 @@ export const testimonials: Testimonial[] = [
   {
     name: "Dina & Reza",
     role: "Pengantin, Jakarta",
-    quote:
-      "Undangannya elegan dan tamu-tamu kami sangat terkesan. Prosesnya cepat dan mudah!",
+    quote: "Undangannya elegan dan tamu-tamu kami sangat terkesan. Prosesnya cepat dan mudah!",
   },
   {
     name: "Maya & Arif",
     role: "Pengantin, Bandung",
-    quote:
-      "Fitur RSVP-nya sangat membantu kami mendata kehadiran tamu. Recommended!",
+    quote: "Fitur RSVP-nya sangat membantu kami mendata kehadiran tamu. Recommended!",
   },
   {
     name: "Sari & Budi",
     role: "Pengantin, Surabaya",
-    quote:
-      "Desainnya cantik dan bisa diakses lewat HP dengan lancar. Terima kasih AdaUndangan!",
+    quote: "Desainnya cantik dan bisa diakses lewat HP dengan lancar. Terima kasih AdaUndangan!",
   },
 ];
 
@@ -175,44 +172,30 @@ export const navLinks = [
   { label: "FAQ", href: "#faq" },
 ];
 
-export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "";
-export const WHATSAPP_MESSAGE = encodeURIComponent(
-  process.env.NEXT_PUBLIC_WHATSAPP_MESSAGE ||
-    "Halo Admin AdaUndangan, saya ingin bertanya tentang undangan digital.",
-);
-export const WHATSAPP_LINK = WHATSAPP_NUMBER
-  ? `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`
-  : "#";
-
-// Aliases for backward compatibility with landing components
 export const LANDING_FEATURES = features;
 export const PRICING_PACKAGES = packages;
 export const NAV_LINKS = navLinks;
-
+export const ORDER_STEPS = orderSteps;
+export const TESTIMONIALS = testimonials;
 export const faqs: FaqItem[] = [
   {
     question: "Apakah undangan bisa diakses lewat HP?",
-    answer:
-      "Tentu. Semua undangan AdaUndangan dirancang mobile-first sehingga tampil sempurna di smartphone.",
+    answer: "Tentu. Semua undangan AdaUndangan dirancang mobile-first sehingga tampil sempurna di smartphone.",
   },
   {
     question: "Berapa lama proses pembuatannya?",
-    answer:
-      "Umumnya 1-3 hari kerja setelah data lengkap kami terima, tergantung paket yang dipilih.",
+    answer: "Umumnya 1-3 hari kerja setelah data lengkap kami terima, tergantung paket yang dipilih.",
   },
   {
     question: "Apakah bisa menambahkan nama tamu?",
-    answer:
-      "Bisa. Setiap tamu dapat menerima tautan personal dengan namanya masing-masing.",
+    answer: "Bisa. Setiap tamu dapat menerima tautan personal dengan namanya masing-masing.",
   },
   {
     question: "Bagaimana cara konfirmasi kehadiran tamu?",
-    answer:
-      "Tersedia fitur RSVP dan buku tamu yang datanya tersimpan rapi di Google Spreadsheet Anda.",
+    answer: "Tersedia fitur RSVP dan buku tamu yang datanya tersimpan rapi di Google Spreadsheet Anda.",
   },
   {
     question: "Apakah data tamu aman?",
-    answer:
-      "Ya. Kami tidak menampilkan data sensitif tamu dan ucapan hanya tampil setelah Anda menyetujuinya.",
+    answer: "Ya. Kami tidak menampilkan data sensitif tamu dan ucapan hanya tampil setelah Anda menyetujuinya.",
   },
 ];
