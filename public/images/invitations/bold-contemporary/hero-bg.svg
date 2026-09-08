@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Bold Contemporary Hero">
+  <rect width="800" height="600" fill="#1a1a2e"/>
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6F61"/>
+      <stop offset="50%" stop-color="#00A8A8"/>
+      <stop offset="100%" stop-color="#FFC800"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#heroGrad)" opacity="0.8"/>
+  <text x="400" y="300" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-weight="700" fill="white">Maya &amp; Kai</text>
+  <text x="400" y="350" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="white" opacity="0.8">Bold Contemporary Wedding</text>
+  <circle cx="400" cy="220" r="35" fill="none" stroke="#FFC800" stroke-width="2"/>
+  <text x="400" y="230" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#FFC800">&amp;</text>
+</svg>

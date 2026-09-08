@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Luxury Gold Wedding">
+  <rect width="1200" height="630" fill="#1a0a00"/>
+  <rect width="1200" height="630" fill="url(#lg1)" opacity="0.4"/>
+  <defs>
+    <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7B1D2A"/>
+      <stop offset="50%" stop-color="#2a1500"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <text x="600" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="52" font-weight="700" fill="#D4AF37">Victoria &amp; Alexander</text>
+  <text x="600" y="340" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#D4AF37" opacity="0.75">Luxury Gold Wedding</text>
+  <text x="600" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#D4AF37" opacity="0.55">12 Juni 2027</text>
+</svg>

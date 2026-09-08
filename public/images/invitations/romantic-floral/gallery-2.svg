@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Romantic Gallery 2">
+  <rect width="800" height="600" fill="#FDF2F4"/>
+  <rect x="100" y="150" width="600" height="300" rx="15" fill="#FFF0F5"/>
+  <text x="400" y="320" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#7B1D2A">Rose Garden</text>
+</svg>

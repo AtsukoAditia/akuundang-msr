@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="Romantic Bride">
+  <rect width="400" height="600" fill="#FDF2F4"/>
+  <circle cx="200" cy="180" r="80" fill="#FFD7E5"/>
+  <rect x="160" y="260" width="80" height="120" rx="40" fill="#FFF0F5"/>
+  <circle cx="170" cy="140" r="15" fill="#FFB6C1" opacity="0.6"/>
+  <circle cx="230" cy="140" r="15" fill="#FFB6C1" opacity="0.6"/>
+  <text x="200" y="450" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#7B1D2A">Bella</text>
+  <text x="200" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#C75B7A">Bride</text>
+</svg>

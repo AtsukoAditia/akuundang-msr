@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Modern Minimalist Wedding">
+  <rect width="1200" height="630" fill="#f8f8f8"/>
+  <rect x="580" y="280" width="40" height="40" fill="#222"/>
+  <text x="600" y="200" text-anchor="middle" font-family="Georgia,serif" font-size="52" font-weight="700" fill="#222">Alex &amp; Jordan</text>
+  <text x="600" y="260" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#666">Modern Minimalist Wedding</text>
+  <text x="600" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#999">13 Maret 2027</text>
+  <line x1="200" y1="310" x2="500" y2="310" stroke="#ddd" stroke-width="1"/>
+  <line x1="700" y1="310" x2="1000" y2="310" stroke="#ddd" stroke-width="1"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Romantic Gallery 6">
+<rect width="800" height="600" fill="#FDF2F4"/>
+  <circle cx="400" cy="300" r="100" fill="#FFD7E5"/>
+  <circle cx="360" cy="280" r="25" fill="#FFB6C1" opacity="0.5"/>
+  <circle cx="440" cy="280" r="25" fill="#FFB6C1" opacity="0.5"/>
+  <text x="400" y="380" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#7B1D2A">Love Story</text>
+</svg>

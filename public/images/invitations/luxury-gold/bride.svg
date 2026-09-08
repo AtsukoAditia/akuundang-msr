@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="Luxury Bride">
+  <rect width="400" height="600" fill="#f8f0e8"/>
+  <circle cx="200" cy="180" r="80" fill="#e8d8c8"/>
+  <rect x="160" y="260" width="80" height="120" rx="40" fill="#f0e8d8"/>
+  <text x="200" y="450" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#5D4E37">Victoria</text>
+  <text x="200" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#8B7355">Bride</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="Rustic Groom">
+  <rect width="400" height="600" fill="#F5F0E8"/>
+  <circle cx="200" cy="180" r="80" fill="#D8CFC0"/>
+  <rect x="160" y="260" width="80" height="120" rx="40" fill="#F0E0D0"/>
+  <text x="200" y="450" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#5D4E37">Ryan</text>
+  <text x="200" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#8B7355">Groom</text>
+</svg>

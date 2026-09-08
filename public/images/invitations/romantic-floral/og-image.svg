@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Romantic Floral Wedding">
+  <rect width="1200" height="630" fill="#FDF2F4"/>
+  <text x="600" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="52" font-weight="700" fill="#7B1D2A">Bella &amp; David</text>
+  <text x="600" y="340" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#7B1D2A" opacity="0.7">Romantic Floral Wedding</text>
+  <text x="600" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#7B1D2A" opacity="0.5">20 Maret 2027</text>
+  <circle cx="550" cy="200" r="30" fill="#FFB6C1" opacity="0.6"/>
+  <circle cx="650" cy="200" r="30" fill="#FFB6C1" opacity="0.6"/>
+  <circle cx="600" cy="170" r="25" fill="#FFB6C1" opacity="0.6"/>
+</svg>

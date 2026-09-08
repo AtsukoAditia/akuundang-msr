@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Luxury Gold Hero">
+  <rect width="800" height="600" fill="#1a0a00"/>
+  <defs>
+    <linearGradient id="luxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7B1D2A"/>
+      <stop offset="50%" stop-color="#2a1500"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#luxGrad)" opacity="0.7"/>
+  <text x="400" y="300" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-weight="700" fill="#D4AF37">Victoria &amp; Alexander</text>
+  <text x="400" y="350" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#D4AF37" opacity="0.8">Luxury Gold Wedding</text>
+</svg>

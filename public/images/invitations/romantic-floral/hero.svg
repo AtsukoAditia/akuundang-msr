@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Romantic Floral Hero">
+  <rect width="800" height="600" fill="#FDF2F4"/>
+  <circle cx="350" cy="200" r="40" fill="#FFB6C1" opacity="0.5"/>
+  <circle cx="450" cy="200" r="40" fill="#FFB6C1" opacity="0.5"/>
+  <circle cx="400" cy="160" r="35" fill="#FFB6C1" opacity="0.5"/>
+  <text x="400" y="320" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-weight="700" fill="#7B1D2A">Bella &amp; David</text>
+  <text x="400" y="370" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#7B1D2A" opacity="0.7">Romantic Floral Wedding</text>
+</svg>

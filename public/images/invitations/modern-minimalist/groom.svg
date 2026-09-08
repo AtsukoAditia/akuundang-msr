@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="Modern Groom">
+  <rect width="400" height="600" fill="#f8f8f8"/>
+  <circle cx="200" cy="180" r="70" fill="#e0e0e0"/>
+  <rect x="160" y="250" width="80" height="120" fill="#f0f0f0"/>
+  <text x="200" y="450" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#222">Alex</text>
+</svg>
