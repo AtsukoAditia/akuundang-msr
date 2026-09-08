@@ -1,8 +1,8 @@
-import CalendarButtons from "@/components/invitation/CalendarButtons";
 import { WeddingEvent } from "@/types/invitation";
 import { format } from "date-fns";
 import { id as localeId } from "date-fns/locale";
-import { Calendar, Clock, MapPin } from "lucide-react";
+import { Calendar as CalendarIcon, Clock, MapPin } from "lucide-react";
+import { motion } from "motion/react";
 import ScrollReveal from "@/components/animation/ScrollReveal";
 import StaggerChildren, { StaggerItem } from "@/components/animation/StaggerChildren";
 
@@ -12,105 +12,135 @@ interface Props {
   coupleName: string;
 }
 
-export default function EventSection({ events, slug, coupleName }: Props) {
-  return (
-    <section id="event" className="relative bg-ivory px-6 py-24 overflow-hidden">
-      <div className="absolute inset-0 bg-noise-texture opacity-[0.02]" />
+function EventCard({ event }: { event: WeddingEvent }) {
+  const startDate = new Date(event.startAt);
+  const endDate = event.endAt ? new Date(event.endAt) : null;
 
-      <div className="relative z-10 mx-auto max-w-4xl">
+  return (
+    <StaggerItem>
+      <motion.div
+        className="rounded-2xl p-6 border shadow-sm hover:shadow-md transition-all duration-300"
+        style={{
+          background: event.isPrimary ? "rgba(var(--theme-accent-rgb), 0.04)" : "white",
+          borderColor: event.isPrimary ? "rgba(var(--theme-accent-rgb), 0.25)" : "rgba(var(--theme-primary-rgb), 0.12)",
+        }}
+        whileHover={{ y: -3 }}
+      >
+        {event.isPrimary && (
+          <div className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 mb-4"
+            style={{ background: "rgba(var(--theme-accent-rgb), 0.15)" }}
+          >
+            <span className="text-xs font-bold uppercase tracking-wide"
+              style={{ color: "rgb(var(--theme-accent-rgb))" }}
+            >
+              Acara Utama
+            </span>
+          </div>
+        )}
+
+        <h3 className="font-display text-2xl font-bold mb-4"
+          style={{ color: "rgb(var(--theme-primary-rgb))" }}
+        >
+          {event.title}
+        </h3>
+
+        <div className="space-y-3">
+          <div className="flex items-start gap-3">
+            <CalendarIcon className="h-5 w-5 mt-0.5 shrink-0"
+              style={{ color: "rgba(var(--theme-accent-rgb), 0.6)" }}
+            />
+            <div>
+              <p className="font-medium" style={{ color: "rgb(var(--theme-primary-rgb))" }}>
+                {format(startDate, "EEEE, dd MMMM yyyy", { locale: localeId })}
+              </p>
+              {event.endAt && event.endAt !== event.startAt && (
+                <p className="text-sm mt-0.5" style={{ color: "rgba(var(--theme-primary-rgb), 0.5)" }}>
+                  s.d. {format(endDate!, "dd MMMM yyyy", { locale: localeId })}
+                </p>
+              )}
+            </div>
+          </div>
+
+          <div className="flex items-start gap-3">
+            <Clock className="h-5 w-5 mt-0.5 shrink-0"
+              style={{ color: "rgba(var(--theme-accent-rgb), 0.6)" }}
+            />
+            <div>
+              <p className="font-medium" style={{ color: "rgb(var(--theme-primary-rgb))" }}>
+                {format(startDate, "HH:mm", { locale: localeId })}
+                {endDate && ` - ${format(endDate, "HH:mm", { locale: localeId })}`} WIB
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-start gap-3">
+            <MapPin className="h-5 w-5 mt-0.5 shrink-0"
+              style={{ color: "rgba(var(--theme-accent-rgb), 0.6)" }}
+            />
+            <div>
+              <p className="font-medium" style={{ color: "rgb(var(--theme-primary-rgb))" }}>
+                {event.venue}
+              </p>
+              {event.address && (
+                <p className="text-sm mt-1 leading-relaxed"
+                  style={{ color: "rgba(var(--theme-primary-rgb), 0.6)" }}
+                >
+                  {event.address}
+                </p>
+              )}
+            </div>
+          </div>
+
+          {event.dressCode && (
+            <div className="pt-2">
+              <span className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs"
+                style={{
+                  background: "rgba(var(--theme-accent-rgb), 0.08)",
+                  color: "rgba(var(--theme-primary-rgb), 0.6)",
+                }}
+              >
+                Dress Code: {event.dressCode}
+              </span>
+            </div>
+          )}
+        </div>
+      </motion.div>
+    </StaggerItem>
+  );
+}
+
+export default function EventSection({ events, slug: _slug, coupleName: _coupleName }: Props) {
+  // Use prefixed names to avoid unused-warning, keep full API compat.
+  void _slug; void _coupleName;
+  if (!events.length) return null;
+
+  return (
+    <section id="event" className="relative px-6 py-24 overflow-hidden"
+      style={{ background: "rgb(var(--theme-bg-rgb))" }}
+    >
+      <div className="absolute inset-0 bg-noise-texture opacity-[0.015]" />
+
+      <div className="absolute top-1/2 right-0 w-80 h-80 rounded-full blur-[100px] pointer-events-none"
+        style={{ background: "rgba(var(--theme-accent-rgb), 0.05)" }}
+      />
+
+      <div className="relative z-10 mx-auto max-w-3xl">
         <ScrollReveal>
-          <div className="text-center mb-16">
-            <h2 className="section-title">Waktu & Tempat</h2>
+          <div className="text-center mb-14">
+            <h2 className="section-title">Acara</h2>
             <div className="ornament-line mt-4">
               <div className="deco-dot" />
             </div>
             <p className="section-subtitle mt-4">
-              Kami mengundang Anda untuk hadir di momen bahagia kami
+              Waktu dan tempat pelaksanaan acara
             </p>
           </div>
         </ScrollReveal>
 
-        <StaggerChildren className="grid gap-8 md:grid-cols-2" stagger={0.15}>
-          {events.map((event) => {
-            const start = new Date(event.startAt);
-            const end = event.endAt ? new Date(event.endAt) : null;
-            return (
-              <StaggerItem key={event.id}>
-                <div className="group rounded-2xl bg-white/80 backdrop-blur-md border border-white/50 p-8 text-center shadow-sm hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300">
-                  {/* Icon */}
-                  <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-gold/10 group-hover:bg-gold/20 transition-colors">
-                    <Calendar className="h-7 w-7 text-gold" />
-                  </div>
-
-                  <h3 className="font-display text-xl font-bold text-burgundy mb-3">
-                    {event.title}
-                  </h3>
-
-                  {/* Date */}
-                  <div className="flex items-center justify-center gap-2 text-sm text-burgundy/70">
-                    <Calendar className="h-3.5 w-3.5 text-gold/60" />
-                    <span>{format(start, "EEEE, dd MMMM yyyy", { locale: localeId })}</span>
-                  </div>
-
-                  {/* Time */}
-                  <div className="flex items-center justify-center gap-2 text-sm text-burgundy/70 mt-1">
-                    <Clock className="h-3.5 w-3.5 text-gold/60" />
-                    <span>
-                      {format(start, "HH:mm")}
-                      {end ? ` - ${format(end, "HH:mm")}` : ""} WIB
-                    </span>
-                  </div>
-
-                  {/* Venue */}
-                  <div className="flex items-start justify-center gap-2 text-sm text-burgundy/60 mt-3">
-                    <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold/50" />
-                    <span>{event.venue}</span>
-                  </div>
-
-                  {event.address && (
-                    <p className="text-xs text-burgundy/40 mt-1">{event.address}</p>
-                  )}
-
-                  {event.dressCode && (
-                    <p className="text-xs text-gold/70 mt-2 font-medium">
-                      Dress Code: {event.dressCode}
-                    </p>
-                  )}
-
-                  {event.mapsUrl && (
-                    <a
-                      href={event.mapsUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-3 inline-block text-xs text-gold underline underline-offset-2 hover:text-gold/80 transition"
-                    >
-                      Lihat di Google Maps
-                    </a>
-                  )}
-
-                  {/* Maps embed */}
-                  {event.mapsEmbedUrl && (
-                    <div className="mt-5 overflow-hidden rounded-xl border border-gold/15 shadow-sm">
-                      <iframe
-                        src={event.mapsEmbedUrl}
-                        width="100%"
-                        height="200"
-                        style={{ border: 0 }}
-                        loading="lazy"
-                        allowFullScreen
-                        referrerPolicy="no-referrer-when-downgrade"
-                        title={`Lokasi ${event.title}`}
-                      />
-                    </div>
-                  )}
-
-                  <div className="mt-5">
-                    <CalendarButtons event={event} slug={slug} coupleName={coupleName} />
-                  </div>
-                </div>
-              </StaggerItem>
-            );
-          })}
+        <StaggerChildren className="space-y-6" stagger={0.12}>
+          {events.map((event) => (
+            <EventCard key={event.id} event={event} />
+          ))}
         </StaggerChildren>
       </div>
     </section>
