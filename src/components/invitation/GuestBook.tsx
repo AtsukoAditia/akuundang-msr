@@ -2,7 +2,7 @@
 
 import { GuestBookEntry } from "@/types/invitation";
 import { Heart, RefreshCw, MessageCircle } from "lucide-react";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import ScrollReveal from "@/components/animation/ScrollReveal";
 
@@ -17,18 +17,26 @@ function EntryBubble({ entry, index }: { entry: GuestBookEntry; index: number })
       initial={{ opacity: 0, y: 20, scale: 0.95 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
       transition={{ delay: index * 0.05, duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-      className={`rounded-2xl p-4 border ${
-        index % 2 === 0
-          ? "bg-white border-gold/15"
-          : "bg-ivory border-gold/10"
-      }`}
+      className="rounded-2xl p-4 border shadow-sm hover:shadow-md transition-shadow duration-300"
+      style={{
+        background: index % 2 === 0 ? "white" : "rgba(var(--theme-bg-rgb), 0.5)",
+        borderColor: "rgba(var(--theme-accent-rgb), 0.12)",
+      }}
     >
       <div className="mb-2 flex items-center justify-between">
         <div className="flex items-center gap-2">
-          <div className="h-7 w-7 rounded-full bg-gold/15 flex items-center justify-center">
-            <Heart className="h-3 w-3 text-gold fill-gold/50" />
+          <div
+            className="h-7 w-7 rounded-full flex items-center justify-center"
+            style={{ background: "rgba(var(--theme-accent-rgb), 0.15)" }}
+          >
+            <Heart
+              className="h-3 w-3"
+              style={{ fill: "rgb(var(--theme-accent-rgb))", color: "rgb(var(--theme-accent-rgb))" }}
+            />
           </div>
-          <p className="font-display font-bold text-burgundy text-sm">{entry.guestName}</p>
+          <p className="font-display font-bold text-sm" style={{ color: "rgb(var(--theme-primary-rgb))" }}>
+            {entry.guestName}
+          </p>
         </div>
         <div className="flex items-center gap-2">
           {entry.attendance === "HADIR" && (
@@ -36,7 +44,7 @@ function EntryBubble({ entry, index }: { entry: GuestBookEntry; index: number })
               Hadir
             </span>
           )}
-          <span className="text-xs text-burgundy/30">
+          <span className="text-xs" style={{ color: "rgba(var(--theme-primary-rgb), 0.3)" }}>
             {new Date(entry.timestamp).toLocaleDateString("id-ID", {
               day: "numeric",
               month: "short",
@@ -45,12 +53,12 @@ function EntryBubble({ entry, index }: { entry: GuestBookEntry; index: number })
         </div>
       </div>
       {entry.message && (
-        <p className="text-sm leading-relaxed text-burgundy/70 pl-0">
+        <p className="text-sm leading-relaxed" style={{ color: "rgba(var(--theme-primary-rgb), 0.65)" }}>
           {entry.message}
         </p>
       )}
       {entry.guestCount > 0 && (
-        <p className="mt-1 text-xs text-burgundy/30">
+        <p className="mt-1 text-xs" style={{ color: "rgba(var(--theme-primary-rgb), 0.35)" }}>
           +{entry.guestCount} tamu
         </p>
       )}
@@ -62,8 +70,8 @@ export default function GuestBook({ slug, enabled }: Props) {
   const [entries, setEntries] = useState<GuestBookEntry[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-  const bottomRef = useRef<HTMLDivElement>(null);
 
+  // ponytail: scroll to top only if user explicitly clicks a "view all" or navigates to this section
   const fetchEntries = useCallback(async () => {
     setLoading(true);
     setError(null);
@@ -83,17 +91,13 @@ export default function GuestBook({ slug, enabled }: Props) {
     if (enabled) fetchEntries();
   }, [enabled, fetchEntries]);
 
-  useEffect(() => {
-    if (!loading && entries.length > 0 && bottomRef.current && typeof bottomRef.current.scrollIntoView === "function") {
-      bottomRef.current.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    }
-  }, [loading, entries.length]);
-
   if (!enabled) return null;
 
   return (
-    <section id="guestbook" className="relative bg-white px-6 py-24 overflow-hidden">
-      <div className="absolute inset-0 bg-noise-texture opacity-[0.02]" />
+    <section id="guestbook" className="relative px-6 py-24 overflow-hidden"
+      style={{ background: "rgb(var(--theme-bg-rgb))" }}
+    >
+      <div className="absolute inset-0 bg-noise-texture opacity-[0.015]" />
 
       <div className="relative z-10 mx-auto max-w-2xl">
         <ScrollReveal>
@@ -108,8 +112,8 @@ export default function GuestBook({ slug, enabled }: Props) {
 
         {loading && (
           <div className="flex flex-col items-center gap-3 py-12">
-            <RefreshCw className="h-6 w-6 animate-spin text-gold" />
-            <p className="text-sm text-burgundy/40">Memuat...</p>
+            <RefreshCw className="h-6 w-6 animate-spin" style={{ color: "rgb(var(--theme-accent-rgb))" }} />
+            <p className="text-sm" style={{ color: "rgba(var(--theme-primary-rgb), 0.4)" }}>Memuat...</p>
           </div>
         )}
 
@@ -119,7 +123,8 @@ export default function GuestBook({ slug, enabled }: Props) {
             <button
               type="button"
               onClick={fetchEntries}
-              className="text-sm text-gold underline hover:text-gold/80"
+              className="text-sm underline"
+              style={{ color: "rgb(var(--theme-accent-rgb))" }}
             >
               Coba lagi
             </button>
@@ -133,10 +138,12 @@ export default function GuestBook({ slug, enabled }: Props) {
             animate={{ opacity: 1, scale: 1 }}
           >
             <div className="relative">
-              <MessageCircle className="h-12 w-12 text-burgundy/15" />
-              <Heart className="absolute -bottom-1 -right-1 h-4 w-4 text-gold/50 fill-gold/30 animate-heartbeat" />
+              <MessageCircle className="h-12 w-12" style={{ color: "rgba(var(--theme-primary-rgb), 0.1)" }} />
+              <Heart className="absolute -bottom-1 -right-1 h-4 w-4 animate-heartbeat"
+                style={{ fill: "rgba(var(--theme-accent-rgb), 0.3)", color: "rgba(var(--theme-accent-rgb), 0.5)" }}
+              />
             </div>
-            <p className="text-sm text-burgundy/40">
+            <p className="text-sm" style={{ color: "rgba(var(--theme-primary-rgb), 0.4)" }}>
               Belum ada ucapan. Jadilah yang pertama!
             </p>
           </motion.div>
@@ -149,7 +156,6 @@ export default function GuestBook({ slug, enabled }: Props) {
                 <EntryBubble key={entry.id} entry={entry} index={i} />
               ))}
             </AnimatePresence>
-            <div ref={bottomRef} />
           </div>
         )}
       </div>
