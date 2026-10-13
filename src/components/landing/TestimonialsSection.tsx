@@ -19,7 +19,7 @@ export default function TestimonialsSection() {
             <h2 className="section-title">Testimoni</h2>
             <div className="ornament-line mt-4"><div className="deco-dot" /></div>
             <p className="section-subtitle mt-4">
-              Kepuasan pasangan yang telah menggunakan AdaUndangan
+              Kepuasan pasangan yang telah menggunakan AkuUndang
             </p>
           </div>
         </ScrollReveal>

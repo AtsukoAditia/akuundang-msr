@@ -31,7 +31,7 @@ describe("generateICS", () => {
 
   it("contains PRODID", () => {
     const ics = generateICS(mockEvent, "Dan & Demo");
-    expect(ics).toContain("PRODID:-//AdaUndangan//ID");
+    expect(ics).toContain("PRODID:-//AkuUndang//ID");
   });
 
   it("contains SUMMARY with couple name", () => {
@@ -52,7 +52,7 @@ describe("generateICS", () => {
 
   it("contains UID", () => {
     const ics = generateICS(mockEvent, "Dan & Demo");
-    expect(ics).toMatch(/UID:.*@adaundangan\.id/);
+    expect(ics).toMatch(/UID:.*@akuundang\.id/);
   });
 
   it("contains DTSTAMP", () => {

@@ -6,7 +6,7 @@ const rusticNatural: InvitationConfig = {
   theme: "rustic-natural",
 
   metadata: {
-    title: "Pernikahan Emma & Ryan — AdaUndangan",
+    title: "Pernikahan Emma & Ryan — AkuUndang",
     description:
       "Kami mengundang Anda untuk bersama kami merayakan hari bahagia pernikahan kami di tengah alam yang asri.",
     ogImage: "/images/invitations/rustic-natural/og-image.jpg",

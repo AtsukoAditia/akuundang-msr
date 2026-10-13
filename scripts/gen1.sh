@@ -5,17 +5,17 @@ cd "$(dirname "$0")/.."
 # ---------- src/config/site.ts ----------
 cat > src/config/site.ts <<'EOF'
 export const siteConfig = {
-  name: "AdaUndangan",
-  domain: "adaundangan.id",
+  name: "AkuUndang",
+  domain: "akuundang.id",
   tagline: "Bagikan Hari Bahagia dalam Satu Tautan",
   description:
-    "AdaUndangan adalah platform website undangan pernikahan digital yang elegan, modern, dan mudah dibagikan hanya dengan satu tautan.",
+    "AkuUndang adalah platform website undangan pernikahan digital yang elegan, modern, dan mudah dibagikan hanya dengan satu tautan.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6281234567890",
   whatsappMessage:
     process.env.NEXT_PUBLIC_WHATSAPP_MESSAGE ||
-    "Halo AdaUndangan, saya ingin bertanya mengenai website undangan pernikahan.",
-  email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL || "halo@adaundangan.id",
+    "Halo AkuUndang, saya ingin bertanya mengenai website undangan pernikahan.",
+  email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL || "halo@akuundang.id",
 };
 
 export function buildWhatsappUrl(message?: string): string {
@@ -101,11 +101,11 @@ export const orderSteps: OrderStep[] = [
 export const testimonials: Testimonial[] = [
   { name: "Dina & Reza", role: "Pengantin, Jakarta", quote: "Undangannya elegan dan tamu-tamu kami sangat terkesan. Prosesnya cepat dan mudah!" },
   { name: "Maya & Arif", role: "Pengantin, Bandung", quote: "Fitur RSVP-nya sangat membantu kami mendata kehadiran tamu. Recommended!" },
-  { name: "Sari & Budi", role: "Pengantin, Surabaya", quote: "Desainnya cantik dan bisa diakses lewat HP dengan lancar. Terima kasih AdaUndangan!" },
+  { name: "Sari & Budi", role: "Pengantin, Surabaya", quote: "Desainnya cantik dan bisa diakses lewat HP dengan lancar. Terima kasih AkuUndang!" },
 ];
 
 export const faqs: FaqItem[] = [
-  { question: "Apakah undangan bisa diakses lewat HP?", answer: "Tentu. Semua undangan AdaUndangan dirancang mobile-first sehingga tampil sempurna di smartphone." },
+  { question: "Apakah undangan bisa diakses lewat HP?", answer: "Tentu. Semua undangan AkuUndang dirancang mobile-first sehingga tampil sempurna di smartphone." },
   { question: "Berapa lama proses pembuatannya?", answer: "Umumnya 1-3 hari kerja setelah data lengkap kami terima, tergantung paket yang dipilih." },
   { question: "Apakah bisa menambahkan nama tamu?", answer: "Bisa. Setiap tamu dapat menerima tautan personal dengan namanya masing-masing." },
   { question: "Bagaimana cara konfirmasi kehadiran tamu?", answer: "Tersedia fitur RSVP dan buku tamu yang datanya tersimpan rapi di Google Spreadsheet Anda." },

@@ -1,4 +1,4 @@
-# AdaUndangan — Task Checklist
+# AkuUndang — Task Checklist
 
 CLINE wajib memperbarui checklist ini.
 
@@ -7,7 +7,7 @@ CLINE wajib memperbarui checklist ini.
 - [x] Baca `.clinerules`, `PROJECT_CONTEXT.md`, dan `docs/`
 - [x] Periksa workspace
 - [x] Inisialisasi Next.js di root
-- [x] Pastikan package `adaundangan`
+- [x] Pastikan package `akuundang`
 - [x] Instal dependency
 - [x] Siapkan script lint, typecheck, test, build
 

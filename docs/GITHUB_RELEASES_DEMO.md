@@ -2,7 +2,7 @@
 
 ## Kesimpulan
 
-GitHub Releases **bisa** digunakan untuk membagikan paket demo/source sebagai file ZIP, tetapi **tidak cocok sebagai hosting live** untuk website AdaUndangan.
+GitHub Releases **bisa** digunakan untuk membagikan paket demo/source sebagai file ZIP, tetapi **tidak cocok sebagai hosting live** untuk website AkuUndang.
 
 ## Yang bisa dilakukan dengan Releases
 

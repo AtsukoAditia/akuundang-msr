@@ -1,8 +1,8 @@
 {
-  "name": "adaundangan",
+  "name": "akuundang",
   "version": "1.0.0",
   "private": true,
-  "description": "AdaUndangan — platform website undangan pernikahan digital tanpa CMS.",
+  "description": "AkuUndang — platform website undangan pernikahan digital tanpa CMS.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

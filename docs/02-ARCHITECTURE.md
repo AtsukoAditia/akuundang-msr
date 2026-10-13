@@ -1,4 +1,4 @@
-# Architecture — AdaUndangan
+# Architecture — AkuUndang
 
 ```text
 Next.js App Router

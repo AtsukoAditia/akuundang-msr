@@ -1,4 +1,4 @@
-// Core types for AdaUndangan invitation configurations
+// Core types for AkuUndang invitation configurations
 
 import type { ThemeKey } from "@/config/themes";
 

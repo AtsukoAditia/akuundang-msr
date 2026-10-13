@@ -1,8 +1,8 @@
-# AdaUndangan — Project Context
+# AkuUndang — Project Context
 
 ## Ringkasan
 
-AdaUndangan adalah platform website undangan pernikahan digital tanpa CMS. Satu deployment mendukung banyak undangan melalui dynamic route dan file konfigurasi TypeScript.
+AkuUndang adalah platform website undangan pernikahan digital tanpa CMS. Satu deployment mendukung banyak undangan melalui dynamic route dan file konfigurasi TypeScript.
 
 ## Tujuan bisnis
 
@@ -54,7 +54,7 @@ Pengunjung
 - npm.
 - Google Sheets server-side.
 - Deployment standar Vercel, bukan static export.
-- Nama aplikasi selalu AdaUndangan.
+- Nama aplikasi selalu AkuUndang.
 
 ## Keputusan arsitektur (sprint 1)
 

@@ -7,7 +7,7 @@
 ## Repository
 
 ```text
-AtsukoAditia/adaundangan-msr
+AtsukoAditia/akuundang-msr
 ```
 
 ## Kondisi awal
@@ -35,7 +35,7 @@ Repository masih kosong:
 
 ## Status setelah tindakan
 
-Repository siap dilanjutkan oleh CLINE untuk membangun source code aplikasi AdaUndangan.
+Repository siap dilanjutkan oleh CLINE untuk membangun source code aplikasi AkuUndang.
 
 ## Catatan CI/CD
 

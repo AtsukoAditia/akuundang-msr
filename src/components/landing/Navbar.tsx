@@ -11,7 +11,7 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-ivory/90 backdrop-blur-md border-b border-gold/20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
-          <Link href="/" className="text-xl font-bold text-burgundy font-display">AdaUndangan</Link>
+          <Link href="/" className="text-xl font-bold text-burgundy font-display">AkuUndang</Link>
           <div className="hidden md:flex items-center gap-6">
             {NAV_LINKS.map((l) => (
               <Link key={l.href} href={l.href} className="text-sm text-burgundy/80 hover:text-burgundy transition-colors">{l.label}</Link>

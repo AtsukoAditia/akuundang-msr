@@ -1,12 +1,12 @@
-# MASTER PROMPT CLINE — ADAUNDANGAN
+# MASTER PROMPT CLINE — AKUUNDANG
 
 Anda bertindak sebagai **Senior Full-Stack Engineer, Software Architect, UI/UX Designer, QA Engineer, Security Engineer, dan DevOps Engineer**. Bangun aplikasi langsung di workspace Visual Studio Code yang terbuka.
 
 ## Identitas wajib
 
-- Brand: **AdaUndangan**
-- Package: `adaundangan`
-- Contoh domain: `https://adaundangan.id`
+- Brand: **AkuUndang**
+- Package: `akuundang`
+- Contoh domain: `https://akuundang.id`
 
 Jangan menggunakan nama brand lain pada kode, metadata, data demo, atau dokumentasi.
 
@@ -26,7 +26,7 @@ Jangan berhenti setelah struktur folder atau mockup. Buat source code, instal de
 
 # 1. Produk yang dibangun
 
-AdaUndangan adalah platform website undangan pernikahan digital tanpa CMS. Satu deployment mendukung banyak pasangan melalui slug.
+AkuUndang adalah platform website undangan pernikahan digital tanpa CMS. Satu deployment mendukung banyak pasangan melalui slug.
 
 Route utama:
 
@@ -101,7 +101,7 @@ Tampilan harus romantis, elegan, modern, premium, bersih, dan mobile-first. Logo
 /public/brand/logo.png
 ```
 
-Jika belum tersedia, gunakan text logo **AdaUndangan** sebagai fallback tanpa menyebabkan error.
+Jika belum tersedia, gunakan text logo **AkuUndang** sebagai fallback tanpa menyebabkan error.
 
 ---
 

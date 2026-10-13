@@ -14,10 +14,10 @@ export async function generateMetadata({
   const config = getInvitationBySlug(slug);
 
   if (!config) {
-    return { title: "Undangan Tidak Ditemukan — AdaUndangan" };
+    return { title: "Undangan Tidak Ditemukan — AkuUndang" };
   }
 
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://adaundangan.id";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://akuundang.id";
 
   return {
     title: config.metadata.title,

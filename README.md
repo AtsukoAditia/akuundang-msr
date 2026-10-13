@@ -1,8 +1,8 @@
-# AdaUndangan
+# AkuUndang
 
 Platform website undangan pernikahan digital tanpa CMS. Satu deployment mendukung banyak pasangan melalui slug.
 
-🔗 **Live Demo**: [adaundangan.id](https://adaundangan.id)
+🔗 **Live Demo**: [akuundang.id](https://akuundang.id)
 
 ## Fitur
 
@@ -71,8 +71,8 @@ src/
 ## Instalasi
 
 ```bash
-git clone git@github.com:AtsukoAditia/adaundangan-msr.git
-cd adaundangan-msr
+git clone git@github.com:AtsukoAditia/akuundang-msr.git
+cd akuundang-msr
 npm install
 ```
 
@@ -214,4 +214,4 @@ Pastikan slug undangan sesuai dengan nama file di `src/data/invitations/` dan `i
 
 ## License
 
-Proprietary — © 2026 AdaUndangan. All rights reserved.
+Proprietary — © 2026 AkuUndang. All rights reserved.

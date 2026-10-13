@@ -1,6 +1,6 @@
 # Definition of Done
 
-- [ ] Seluruh brand menggunakan AdaUndangan.
+- [ ] Seluruh brand menggunakan AkuUndang.
 - [ ] Landing dan dynamic invitation tersedia.
 - [ ] Data demo lengkap.
 - [ ] Nama tamu, cover, musik, countdown, galeri, Maps, kalender, RSVP, dan guestbook bekerja.

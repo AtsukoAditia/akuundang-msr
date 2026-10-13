@@ -1,6 +1,6 @@
 # Feature Audit Checklist
 
-Gunakan dokumen ini untuk audit fitur AdaUndangan.
+Gunakan dokumen ini untuk audit fitur AkuUndang.
 
 ## Landing page
 

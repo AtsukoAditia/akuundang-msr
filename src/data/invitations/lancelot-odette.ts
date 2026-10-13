@@ -6,7 +6,7 @@ const lancelotOdette: InvitationConfig = {
   theme: "elegant",
 
   metadata: {
-    title: "Pernikahan Lancelot & Odette — AdaUndangan",
+    title: "Pernikahan Lancelot & Odette — AkuUndang",
     description:
       "Kami mengundang Anda untuk bersama kami merayakan hari bahagia pernikahan Lancelot dan Odette.",
     ogImage: "/images/invitations/lancelot-odette/hero.webp",

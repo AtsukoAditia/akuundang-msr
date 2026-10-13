@@ -163,7 +163,7 @@ export const testimonials: Testimonial[] = [
     name: "Sari & Budi",
     role: "Pengantin, Surabaya",
     quote:
-      "Desainnya cantik dan bisa diakses lewat HP dengan lancar. Terima kasih AdaUndangan!",
+      "Desainnya cantik dan bisa diakses lewat HP dengan lancar. Terima kasih AkuUndang!",
   },
 ];
 
@@ -179,7 +179,7 @@ export const WHATSAPP_NUMBER =
   process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6281234567890";
 export const WHATSAPP_MESSAGE = encodeURIComponent(
   process.env.NEXT_PUBLIC_WHATSAPP_MESSAGE ||
-    "Halo Admin AdaUndangan, saya ingin bertanya tentang undangan digital.",
+    "Halo Admin AkuUndang, saya ingin bertanya tentang undangan digital.",
 );
 export const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MESSAGE}`;
 
@@ -194,7 +194,7 @@ export const faqs: FaqItem[] = [
   {
     question: "Apakah undangan bisa diakses lewat HP?",
     answer:
-      "Tentu. Semua undangan AdaUndangan dirancang mobile-first sehingga tampil sempurna di smartphone.",
+      "Tentu. Semua undangan AkuUndang dirancang mobile-first sehingga tampil sempurna di smartphone.",
   },
   {
     question: "Berapa lama proses pembuatannya?",

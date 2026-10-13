@@ -1,5 +1,5 @@
 /**
- * Theme type definitions for AdaUndangan multi-template system.
+ * Theme type definitions for AkuUndang multi-template system.
  *
  * Each theme describes the full visual identity for an invitation template,
  * including colours, typography, layout primitives, and style variants.

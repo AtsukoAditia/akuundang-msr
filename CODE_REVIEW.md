@@ -1,4 +1,4 @@
-# Code Review — AdaUndangan
+# Code Review — AkuUndang
 
 ## Overview
 Next.js 15 App Router, React 19, TypeScript, Tailwind CSS, motion (framer-motion).

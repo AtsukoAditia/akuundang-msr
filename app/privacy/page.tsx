@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Kebijakan Privasi — AdaUndangan",
+  title: "Kebijakan Privasi — AkuUndang",
   description:
-    "Kebijakan privasi platform undangan pernikahan digital AdaUndangan.",
+    "Kebijakan privasi platform undangan pernikahan digital AkuUndang.",
 };
 
 export default function PrivacyPage() {
@@ -18,7 +18,7 @@ export default function PrivacyPage() {
             1. Informasi yang Dikumpulkan
           </h2>
           <p>
-            AdaUndangan mengumpulkan informasi yang Anda berikan secara sukarela
+            AkuUndang mengumpulkan informasi yang Anda berikan secara sukarela
             melalui formulir RSVP dan buku tamu, termasuk nama, pesan, dan
             konfirmasi kehadiran. Data ini disimpan di Google Spreadsheet milik
             pemilik undangan.
@@ -65,7 +65,7 @@ export default function PrivacyPage() {
           </h2>
           <p>
             Anda dapat meminta penghapusan data Anda dengan menghubungi pemilik
-            undangan atau tim AdaUndangan melalui WhatsApp. Kami akan memproses
+            undangan atau tim AkuUndang melalui WhatsApp. Kami akan memproses
             permintaan Anda dalam waktu 7 hari kerja.
           </p>
         </section>
@@ -88,7 +88,7 @@ export default function PrivacyPage() {
           <p>
             Jika Anda memiliki pertanyaan tentang kebijakan privasi ini, silakan
             hubungi kami melalui WhatsApp yang tersedia di halaman utama
-            AdaUndangan.
+            AkuUndang.
           </p>
         </section>
       </div>

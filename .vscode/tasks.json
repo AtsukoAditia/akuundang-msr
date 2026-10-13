@@ -2,7 +2,7 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "AdaUndangan: Dev",
+      "label": "AkuUndang: Dev",
       "type": "shell",
       "command": "npm run dev",
       "isBackground": true,
@@ -10,7 +10,7 @@
       "group": "build"
     },
     {
-      "label": "AdaUndangan: Validate",
+      "label": "AkuUndang: Validate",
       "type": "shell",
       "command": "npm run lint && npm run typecheck && npm run test && npm run build",
       "problemMatcher": [],
@@ -20,7 +20,7 @@
       }
     },
     {
-      "label": "AdaUndangan: Lint",
+      "label": "AkuUndang: Lint",
       "type": "shell",
       "command": "npm run lint",
       "problemMatcher": [
@@ -28,7 +28,7 @@
       ]
     },
     {
-      "label": "AdaUndangan: Typecheck",
+      "label": "AkuUndang: Typecheck",
       "type": "shell",
       "command": "npm run typecheck",
       "problemMatcher": [
@@ -36,13 +36,13 @@
       ]
     },
     {
-      "label": "AdaUndangan: Test",
+      "label": "AkuUndang: Test",
       "type": "shell",
       "command": "npm run test",
       "problemMatcher": []
     },
     {
-      "label": "AdaUndangan: Build",
+      "label": "AkuUndang: Build",
       "type": "shell",
       "command": "npm run build",
       "problemMatcher": []

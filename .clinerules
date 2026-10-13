@@ -1,9 +1,9 @@
-# AdaUndangan — CLINE Rules
+# AkuUndang — CLINE Rules
 
 ## Identitas
 
-- Nama aplikasi dan brand adalah `AdaUndangan`.
-- Nama package adalah `adaundangan`.
+- Nama aplikasi dan brand adalah `AkuUndang`.
+- Nama package adalah `akuundang`.
 - Jangan menggunakan nama brand lain dalam source code, metadata, contoh, dan dokumentasi.
 - UI dan dokumentasi pengguna menggunakan Bahasa Indonesia.
 - Nama variabel, fungsi, type, interface, dan file kode menggunakan Bahasa Inggris.
@@ -59,7 +59,7 @@
 - Burgundy `#7B1D2A`, Gold `#D4AF37`, Ivory `#FFFDF7`.
 - Mobile-first, aksesibel, dan tanpa horizontal overflow.
 - Hormati `prefers-reduced-motion`.
-- Sediakan fallback text logo `AdaUndangan`.
+- Sediakan fallback text logo `AkuUndang`.
 
 ## RSVP dan keamanan
 

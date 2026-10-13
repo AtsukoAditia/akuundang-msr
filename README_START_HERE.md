@@ -1,11 +1,11 @@
-# AdaUndangan — CLINE Workspace Starter
+# AkuUndang — CLINE Workspace Starter
 
-Starter pack ini digunakan untuk membangun **AdaUndangan**, platform website undangan pernikahan digital berbasis Next.js yang akan di-deploy ke Vercel.
+Starter pack ini digunakan untuk membangun **AkuUndang**, platform website undangan pernikahan digital berbasis Next.js yang akan di-deploy ke Vercel.
 
 ## Cara memakai
 
 1. Ekstrak ZIP ke folder workspace baru.
-2. Buka `adaundangan.code-workspace` di Visual Studio Code.
+2. Buka `akuundang.code-workspace` di Visual Studio Code.
 3. Pasang extension yang direkomendasikan.
 4. Buka CLINE.
 5. Salin isi `CLINE_MASTER_PROMPT.md` sebagai task pertama.
@@ -26,9 +26,9 @@ Starter pack ini digunakan untuk membangun **AdaUndangan**, platform website und
 
 ## Identitas
 
-- Brand: **AdaUndangan**
-- Package: `adaundangan`
-- Contoh domain: `adaundangan.id`
-- Contoh URL: `https://adaundangan.id/demo-dan-demo`
+- Brand: **AkuUndang**
+- Package: `akuundang`
+- Contoh domain: `akuundang.id`
+- Contoh URL: `https://akuundang.id/demo-dan-demo`
 
 Starter pack belum berisi source code aplikasi lengkap. CLINE akan membuatnya berdasarkan dokumen ini.

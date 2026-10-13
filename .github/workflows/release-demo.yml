@@ -50,7 +50,7 @@ jobs:
       - name: Create package
         run: |
           mkdir -p release
-          zip -r "release/adaundangan-${{ steps.version.outputs.value }}.zip" . \
+          zip -r "release/akuundang-${{ steps.version.outputs.value }}.zip" . \
             -x '.git/*' \
             -x 'node_modules/*' \
             -x '.next/cache/*' \
@@ -63,9 +63,9 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.version.outputs.value }}
-          name: AdaUndangan Demo ${{ steps.version.outputs.value }}
+          name: AkuUndang Demo ${{ steps.version.outputs.value }}
           body: |
-            Paket demo/source AdaUndangan.
+            Paket demo/source AkuUndang.
 
             Catatan:
             - GitHub Releases dipakai untuk distribusi ZIP.

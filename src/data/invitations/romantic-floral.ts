@@ -6,7 +6,7 @@ const romanticFloral: InvitationConfig = {
   theme: "romantic-floral",
 
   metadata: {
-    title: "Pernikahan Bella & David — AdaUndangan",
+    title: "Pernikahan Bella & David — AkuUndang",
     description:
       "Kami mengundang Anda untuk bersama kami merayakan hari bahagia pernikahan kami di tengah keindahan taman bunga.",
     ogImage: "/images/invitations/romantic-floral/og-image.jpg",

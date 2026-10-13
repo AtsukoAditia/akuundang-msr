@@ -6,7 +6,7 @@ const demoDanDemo: InvitationConfig = {
   theme: "elegant",
 
   metadata: {
-    title: "Pernikahan Demo & Demo — AdaUndangan",
+    title: "Pernikahan Demo & Demo — AkuUndang",
     description:
       "Kami mengundang Anda untuk bersama kami merayakan hari bahagia pernikahan kami.",
     ogImage: "/images/invitations/demo-og.svg",

@@ -167,7 +167,7 @@ export default function InvitationCover({ config, guestName, onOpen }: Props) {
             animate={{ opacity: 1 }}
             transition={{ delay: 2 }}
           >
-            Powered by AdaUndangan
+            Powered by AkuUndang
           </motion.p>
         </div>
 

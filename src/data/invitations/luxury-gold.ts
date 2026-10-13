@@ -6,7 +6,7 @@ const luxuryGold: InvitationConfig = {
   theme: "luxury-gold",
 
   metadata: {
-    title: "Pernikahan Victoria & Alexander — AdaUndangan",
+    title: "Pernikahan Victoria & Alexander — AkuUndang",
     description:
       "Dengan penuh kebahagiaan, kami mengundang Anda untuk hadir dan merayakan momen istimewa pernikahan kami.",
     ogImage: "/images/invitations/luxury-gold/og-image.jpg",

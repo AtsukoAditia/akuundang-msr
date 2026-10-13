@@ -2,7 +2,7 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "AdaUndangan: Next.js Debug",
+      "name": "AkuUndang: Next.js Debug",
       "type": "node-terminal",
       "request": "launch",
       "command": "npm run dev"

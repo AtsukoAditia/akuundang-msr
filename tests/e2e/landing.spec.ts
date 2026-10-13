@@ -8,7 +8,7 @@ test.describe("Landing Page", () => {
   });
 
   test("loads hero section with title", async ({ page }) => {
-    await expect(page).toHaveTitle(/AdaUndangan/i);
+    await expect(page).toHaveTitle(/AkuUndang/i);
     await expect(page.getByText("Bagikan Hari Bahagia")).toBeVisible();
     await expect(page.getByText("dalam Satu Tautan")).toBeVisible();
   });
@@ -57,6 +57,6 @@ test.describe("Landing Page", () => {
   });
 
   test("navbar links are visible on desktop", async ({ page }) => {
-    await expect(page.getByRole("link", { name: "AdaUndangan" })).toBeVisible();
+    await expect(page.getByRole("link", { name: "AkuUndang" })).toBeVisible();
   });
 });

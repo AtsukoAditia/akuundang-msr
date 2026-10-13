@@ -1,4 +1,4 @@
-# Data Model — AdaUndangan
+# Data Model — AkuUndang
 
 ## InvitationConfig
 

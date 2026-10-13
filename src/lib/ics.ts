@@ -24,7 +24,7 @@ function toICSDate(dateStr: string): string {
  * Generate ICS content for a wedding event.
  */
 export function generateICS(event: WeddingEvent, coupleName: string): string {
-  const uid = `${event.id}-${event.startAt.replace(/[^0-9]/g, "")}@adaundangan.id`;
+  const uid = `${event.id}-${event.startAt.replace(/[^0-9]/g, "")}@akuundang.id`;
   const dtstamp = toICSDate(new Date().toISOString());
   const dtstart = toICSDate(event.startAt);
   const dtend = toICSDate(event.endAt);
@@ -32,7 +32,7 @@ export function generateICS(event: WeddingEvent, coupleName: string): string {
   return [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//AdaUndangan//ID",
+    "PRODID:-//AkuUndang//ID",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VEVENT",
