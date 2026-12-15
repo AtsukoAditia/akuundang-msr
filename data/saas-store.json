@@ -1,0 +1,599 @@
+[
+  {
+    "id": "inv-a29b1c2d",
+    "slug": "ngaji-bulanan-gus",
+    "tier": "custom",
+    "themeId": "swiss-editorial",
+    "payload": {
+      "eventType": "pengajian",
+      "eventLabel": "Pengajian & Doa Bersama",
+      "headline": "Ngaji Bulanan",
+      "coverImage": "https://placehold.co/1200x800/EFECE4/1F4E3D.svg?text=Foto%20Sampul%20Acara%0A(1200x800)",
+      "primaryPerson": {
+        "fullName": "Ngaji Bulanan",
+        "nickname": "Ngaji",
+        "parentLine": "",
+        "photoUrl": "https://placehold.co/600x800/EFECE4/141413.svg?text=Foto%20Utama%0A(600x800)"
+      },
+      "eventDate": "2027-03-21",
+      "city": "Jakarta",
+      "openingGreeting": "Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dalam acara kami.",
+      "quote": {
+        "text": "Semoga setiap langkah yang kita mulai hari ini membawa keberkahan dan kebahagiaan.",
+        "source": "Doa Bersama"
+      },
+      "sessions": [
+        {
+          "id": "sesi-1",
+          "title": "Pengajian & Doa Bersama",
+          "date": "2027-03-21",
+          "startTime": "10:00",
+          "endTime": "13:00",
+          "timezone": "WIB",
+          "venueName": "Balai Kartini",
+          "address": "Balai Kartini, Jakarta",
+          "mapsUrl": "https://maps.google.com/?q=Balai%20Kartini%20Jakarta"
+        }
+      ],
+      "stories": [],
+      "gallery": [
+        "https://placehold.co/800x600/EFECE4/1F4E3D.svg?text=Galeri%20Foto%201%0A(800x600)",
+        "https://placehold.co/800x600/EFECE4/141413.svg?text=Galeri%20Foto%202%0A(800x600)"
+      ],
+      "bankAccounts": [],
+      "musicTitle": "Instrumen Akustik Hangat",
+      "closingNote": "Atas kehadiran serta doa restu Bapak/Ibu/Saudara/i, kami ucapkan terima kasih.",
+      "hostWhatsApp": "6281234567890"
+    },
+    "guests": [],
+    "orders": [
+      {
+        "id": "ord-0203BD",
+        "invitationId": "inv-a29b1c2d",
+        "fromTier": "premium",
+        "toTier": "custom",
+        "targetPrice": 120000,
+        "creditApplied": 100000,
+        "amountDue": 20000,
+        "uniqueCode": 889,
+        "totalPayable": 20889,
+        "method": "qris",
+        "status": "lunas",
+        "createdAt": "2026-12-11T08:50:07.824Z",
+        "paidAt": "2026-12-11T08:50:10.302Z"
+      },
+      {
+        "id": "ord-BC48A1",
+        "invitationId": "inv-a29b1c2d",
+        "fromTier": "plus",
+        "toTier": "premium",
+        "targetPrice": 100000,
+        "creditApplied": 50000,
+        "amountDue": 50000,
+        "uniqueCode": 946,
+        "totalPayable": 50946,
+        "method": "qris",
+        "status": "lunas",
+        "createdAt": "2026-12-11T08:50:05.170Z",
+        "paidAt": "2026-12-11T08:50:06.854Z"
+      },
+      {
+        "id": "ord-A7C242",
+        "invitationId": "inv-a29b1c2d",
+        "fromTier": "free",
+        "toTier": "plus",
+        "targetPrice": 50000,
+        "creditApplied": 0,
+        "amountDue": 50000,
+        "uniqueCode": 206,
+        "totalPayable": 50206,
+        "method": "qris",
+        "status": "lunas",
+        "createdAt": "2026-12-11T08:49:58.184Z",
+        "paidAt": "2026-12-11T08:50:00.455Z"
+      }
+    ],
+    "createdAt": "2026-12-11T08:14:20.020Z",
+    "updatedAt": "2026-12-11T08:50:10.302Z"
+  },
+  {
+    "id": "inv-raka-nadira",
+    "slug": "raka-nadira",
+    "tier": "plus",
+    "themeId": "kampung-senja",
+    "payload": {
+      "eventType": "pernikahan",
+      "eventLabel": "Walimatul 'Urs",
+      "headline": "Raka Pratama & Nadira Kusuma",
+      "coverImage": "https://placehold.co/1200x800/EFE4D6/B54E2F.svg?text=Foto%20Sampul%20Prewedding%0A(1200x800)",
+      "dressCode": "Kebaya / Batik Nuansa Bumi & Krem",
+      "primaryPerson": {
+        "fullName": "Raka Pratama, S.T.",
+        "nickname": "Raka",
+        "parentLine": "Putra pertama Bapak Hendra Wijaya & Ibu Ratna Sari",
+        "childOrder": "Putra Pertama",
+        "photoUrl": "https://placehold.co/600x800/EFE4D6/2A1E17.svg?text=Foto%20Mempelai%20Pria%0A(600x800)"
+      },
+      "secondaryPerson": {
+        "fullName": "Nadira Kusuma, S.Psi.",
+        "nickname": "Nadira",
+        "parentLine": "Putri kedua Bapak Bambang Kusuma & Ibu Dewi Anggraini",
+        "childOrder": "Putri Kedua",
+        "photoUrl": "https://placehold.co/600x800/EFE4D6/2A1E17.svg?text=Foto%20Mempelai%20Wanita%0A(600x800)"
+      },
+      "eventDate": "2027-02-14",
+      "city": "Bandung",
+      "openingGreeting": "Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri akad nikah dan resepsi pernikahan kami.",
+      "quote": {
+        "text": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri supaya kamu merasa tenteram di sampingnya.",
+        "source": "QS. Ar-Rum: 21"
+      },
+      "sessions": [
+        {
+          "id": "akad",
+          "title": "Akad Nikah",
+          "date": "2027-02-14",
+          "startTime": "08:00",
+          "endTime": "10:00",
+          "timezone": "WIB",
+          "venueName": "Masjid Agung Al-Ukhuwah",
+          "address": "Jl. Wastukencana No. 27, Babakan Ciamis, Kota Bandung",
+          "mapsUrl": "https://maps.google.com/?q=Masjid+Agung+Al+Ukhuwah+Bandung"
+        },
+        {
+          "id": "resepsi",
+          "title": "Resepsi Siang",
+          "date": "2027-02-14",
+          "startTime": "11:00",
+          "endTime": "14:00",
+          "timezone": "WIB",
+          "venueName": "Gedung Sate Paviliun Timur",
+          "address": "Jl. Diponegoro No. 22, Citarum, Kota Bandung",
+          "mapsUrl": "https://maps.google.com/?q=Gedung+Sate+Bandung"
+        }
+      ],
+      "stories": [
+        {
+          "id": "s1",
+          "year": "2022",
+          "title": "Pertama Bertemu di Bandung",
+          "description": "Berawal dari proyek desain komunitas di kawasan Dago, kami mulai sering berdiskusi dan berbagi cerita."
+        },
+        {
+          "id": "s2",
+          "year": "2025",
+          "title": "Lamaran Keluarga",
+          "description": "Kedua keluarga bertemu secara hangat di rumah Nadira untuk menyepakati niat baik menuju pernikahan."
+        },
+        {
+          "id": "s3",
+          "year": "2027",
+          "title": "Hari Bahagia",
+          "description": "Memulai babak baru sebagai suami istri dengan doa restu keluarga dan sahabat."
+        }
+      ],
+      "gallery": [
+        "https://placehold.co/800x1000/EFE4D6/B54E2F.svg?text=Galeri%20Prewedding%201%0A(800x1000)",
+        "https://placehold.co/800x1000/E7DBC9/2A1E17.svg?text=Galeri%20Prewedding%202%0A(800x1000)",
+        "https://placehold.co/800x600/EFE4D6/B54E2F.svg?text=Galeri%20Lamaran%203%0A(800x600)",
+        "https://placehold.co/800x600/E7DBC9/2A1E17.svg?text=Galeri%20Keluarga%204%0A(800x600)"
+      ],
+      "bankAccounts": [
+        {
+          "id": "bca-1",
+          "bankName": "Bank BCA",
+          "accountNumber": "7770891234",
+          "accountHolder": "Raka Pratama"
+        },
+        {
+          "id": "mandiri-1",
+          "bankName": "Bank Mandiri",
+          "accountNumber": "1310019283746",
+          "accountHolder": "Nadira Kusuma"
+        }
+      ],
+      "musicTitle": "Lagu Instrumen Akustik",
+      "musicUrl": "",
+      "closingNote": "Kehadiran dan doa restu Bapak/Ibu/Saudara/i merupakan kebahagiaan terbesar bagi keluarga kami.",
+      "hostWhatsApp": "6281234567890"
+    },
+    "guests": [
+      {
+        "id": "g-1",
+        "name": "Bapak H. Ahmad Fauzi",
+        "phone": "081234567801",
+        "normalizedPhone": "6281234567801",
+        "group": "Keluarga Besar",
+        "token": "fauzi-01",
+        "waSentAt": "2026-12-08T09:15:00.000Z",
+        "firstOpenedAt": "2026-12-08T10:02:00.000Z",
+        "rsvpStatus": "hadir",
+        "pax": 2,
+        "wishMessage": "Barakallahu lakuma, semoga menjadi keluarga sakinah mawaddah warahmah.",
+        "rsvpAt": "2026-12-08T10:05:00.000Z",
+        "envelopeConfirmed": true,
+        "envelopeAmount": 500000,
+        "envelopeAccount": "Bank BCA",
+        "checkedInAt": null
+      },
+      {
+        "id": "g-2",
+        "name": "Rina Wulandari",
+        "phone": "085611223344",
+        "normalizedPhone": "6285611223344",
+        "group": "Rekan Kantor",
+        "token": "rina-02",
+        "waSentAt": "2026-12-09T13:30:00.000Z",
+        "firstOpenedAt": "2026-12-09T14:10:00.000Z",
+        "rsvpStatus": "hadir",
+        "pax": 1,
+        "wishMessage": "Selamat menempuh hidup baru Raka & Nadira! Sampai ketemu di Bandung.",
+        "rsvpAt": "2026-12-09T14:12:00.000Z",
+        "envelopeConfirmed": false,
+        "envelopeAmount": 0,
+        "envelopeAccount": "",
+        "checkedInAt": null
+      },
+      {
+        "id": "g-3",
+        "name": "Bagas Setiawan & Partner",
+        "phone": "081399887766",
+        "normalizedPhone": "6281399887766",
+        "group": "Sahabat Kuliah",
+        "token": "bagas-03",
+        "waSentAt": "2026-12-10T08:00:00.000Z",
+        "firstOpenedAt": null,
+        "rsvpStatus": "pending",
+        "pax": 2,
+        "wishMessage": "",
+        "rsvpAt": null,
+        "envelopeConfirmed": false,
+        "envelopeAmount": 0,
+        "envelopeAccount": "",
+        "checkedInAt": null
+      },
+      {
+        "id": "g-4",
+        "name": "Ibu Siti Aminah",
+        "phone": "081122334455",
+        "normalizedPhone": "628112233455",
+        "group": "Tetangga",
+        "token": "siti-04",
+        "waSentAt": null,
+        "firstOpenedAt": null,
+        "rsvpStatus": "ragu",
+        "pax": 1,
+        "wishMessage": "InsyaAllah diusahakan hadir ya nak.",
+        "rsvpAt": "2026-12-10T11:20:00.000Z",
+        "envelopeConfirmed": false,
+        "envelopeAmount": 0,
+        "envelopeAccount": "",
+        "checkedInAt": null
+      }
+    ],
+    "orders": [],
+    "createdAt": "2026-12-11T08:00:21.544Z",
+    "updatedAt": "2026-12-11T08:00:21.544Z"
+  },
+  {
+    "id": "inv-aqiqah-arsya",
+    "slug": "aqiqah-arsya",
+    "tier": "free",
+    "themeId": "sakinah",
+    "payload": {
+      "eventType": "aqiqah",
+      "eventLabel": "Tasyakuran Aqiqah",
+      "headline": "Arsya Malik Rahman",
+      "coverImage": "https://placehold.co/1200x800/E8EFE6/2D6A4F.svg?text=Foto%20Utama%20Bayi%20%26%20Keluarga%0A(1200x800)",
+      "dressCode": "Busana Muslim Putih / Hijau Sage",
+      "primaryPerson": {
+        "fullName": "Arsya Malik Rahman",
+        "nickname": "Arsya",
+        "parentLine": "Putra pertama Bapak Dimas Rahman & Ibu Nadia Putri",
+        "childOrder": "Lahir 18 November 2026 di Jakarta",
+        "photoUrl": "https://placehold.co/600x600/E8EFE6/18241E.svg?text=Foto%20Ananda%20Arsya%0A(600x600)"
+      },
+      "eventDate": "2027-01-17",
+      "city": "Jakarta Selatan",
+      "openingGreeting": "Puji syukur ke hadirat Allah SWT atas kelahiran putra pertama kami. Kami mengundang Bapak/Ibu/Saudara/i dalam acara tasyakuran aqiqah dan doa bersama.",
+      "quote": {
+        "text": "Setiap anak tergadai dengan aqiqahnya yang disembelih pada hari ketujuh, dicukur rambutnya, dan diberi nama.",
+        "source": "HR. Abu Dawud"
+      },
+      "sessions": [
+        {
+          "id": "tasyakuran",
+          "title": "Pembacaan Doa & Ramah Tamah",
+          "date": "2027-01-17",
+          "startTime": "10:00",
+          "endTime": "13:00",
+          "timezone": "WIB",
+          "venueName": "Kediaman Keluarga Rahman",
+          "address": "Jl. Kemang Timur No. 48, Jakarta Selatan",
+          "mapsUrl": "https://maps.google.com/?q=Kemang+Timur+Jakarta+Selatan"
+        }
+      ],
+      "stories": [],
+      "gallery": [
+        "https://placehold.co/800x600/E8EFE6/2D6A4F.svg?text=Momen%20Lahiran%0A(800x600)",
+        "https://placehold.co/800x600/E8EFE6/18241E.svg?text=Keluarga%20Kecil%0A(800x600)"
+      ],
+      "bankAccounts": [
+        {
+          "id": "bsi-1",
+          "bankName": "Bank Syariah Indonesia (BSI)",
+          "accountNumber": "7182930456",
+          "accountHolder": "Dimas Rahman"
+        }
+      ],
+      "musicTitle": "Sholawat Badar Instrumen Lembut",
+      "closingNote": "Terima kasih atas doa terbaik untuk tumbuh kembang ananda Arsya menjadi anak yang sholeh.",
+      "hostWhatsApp": "6281298765432"
+    },
+    "guests": [
+      {
+        "id": "g-a1",
+        "name": "Om Teguh & Tante Maya",
+        "phone": "081277889900",
+        "normalizedPhone": "628127788900",
+        "group": "Keluarga",
+        "token": "teguh-01",
+        "waSentAt": "2026-12-11T08:00:21.544Z",
+        "firstOpenedAt": "2026-12-11T08:00:21.544Z",
+        "rsvpStatus": "hadir",
+        "pax": 2,
+        "wishMessage": "Selamat atas kelahiran Arsya, semoga sehat selalu.",
+        "rsvpAt": "2026-12-11T08:00:21.544Z",
+        "envelopeConfirmed": false,
+        "envelopeAmount": 0,
+        "envelopeAccount": "",
+        "checkedInAt": null
+      }
+    ],
+    "orders": [],
+    "createdAt": "2026-12-11T08:00:21.544Z",
+    "updatedAt": "2026-12-11T08:00:21.544Z"
+  },
+  {
+    "id": "inv-ulang-tahun-alya",
+    "slug": "ulang-tahun-alya",
+    "tier": "plus",
+    "themeId": "istana-putri",
+    "payload": {
+      "eventType": "ulang-tahun",
+      "eventLabel": "Perayaan Ulang Tahun ke-5",
+      "headline": "Alya Kirana Putri",
+      "coverImage": "https://placehold.co/1200x800/FCEBF2/A83B68.svg?text=Banner%20Ulang%20Tahun%20Alya%0A(1200x800)",
+      "dressCode": "Pastel / Pink / Putih Ceria",
+      "primaryPerson": {
+        "fullName": "Alya Kirana Putri",
+        "nickname": "Alya",
+        "parentLine": "Putri dari Ayah Fajar Nugroho & Bunda Sari Puspita",
+        "childOrder": "Ulang Tahun ke-5",
+        "photoUrl": "https://placehold.co/600x800/FCEBF2/2B1922.svg?text=Foto%20Putri%20Alya%0A(600x800)"
+      },
+      "eventDate": "2027-03-06",
+      "city": "Surabaya",
+      "openingGreeting": "Halo teman-teman dan Bapak/Ibu semua! Yuk ikut merayakan hari ulang tahun Alya yang ke-5 bersama cerita dongeng, permainan seru, dan tiup lilin bersama.",
+      "quote": {
+        "text": "Semoga Alya tumbuh menjadi anak yang ceria, pemberani, sehat selalu, dan penuh rasa ingin tahu.",
+        "source": "Doa Ayah & Bunda"
+      },
+      "sessions": [
+        {
+          "id": "pesta-anak",
+          "title": "Dongeng, Games & Tiup Lilin",
+          "date": "2027-03-06",
+          "startTime": "15:00",
+          "endTime": "17:30",
+          "timezone": "WIB",
+          "venueName": "Taman Kaca Ciputra World",
+          "address": "Jl. Mayjen Sungkono No. 89, Surabaya",
+          "mapsUrl": "https://maps.google.com/?q=Ciputra+World+Surabaya"
+        }
+      ],
+      "stories": [
+        {
+          "id": "u1",
+          "year": "15:00",
+          "title": "Registrasi & Foto Booth Istana",
+          "description": "Penukaran suvenir topi mahkota dan foto bersama di pintu masuk."
+        },
+        {
+          "id": "u2",
+          "year": "15:45",
+          "title": "Pertunjukan Dongeng & Sulap",
+          "description": "Sesi interaktif untuk anak-anak bersama Kak Bimo."
+        },
+        {
+          "id": "u3",
+          "year": "16:45",
+          "title": "Tiup Lilin & Potong Kue",
+          "description": "Menyanyi bersama dan pembagian goodie bag."
+        }
+      ],
+      "gallery": [
+        "https://placehold.co/800x1000/FCEBF2/A83B68.svg?text=Foto%20Alya%20ke-1%0A(800x1000)",
+        "https://placehold.co/800x1000/F7E1EA/2B1922.svg?text=Foto%20Alya%20ke-2%0A(800x1000)",
+        "https://placehold.co/800x600/FCEBF2/A83B68.svg?text=Momen%20Bersama%20Keluarga%0A(800x600)"
+      ],
+      "bankAccounts": [
+        {
+          "id": "bca-alya",
+          "bankName": "Bank BCA",
+          "accountNumber": "0881239988",
+          "accountHolder": "Sari Puspita"
+        }
+      ],
+      "musicTitle": "Kotak Musik Dongeng Ceria",
+      "closingNote": "Kehadiran teman-teman akan membuat hari ulang tahun Alya terasa jauh lebih meriah!",
+      "hostWhatsApp": "6281333445566"
+    },
+    "guests": [
+      {
+        "id": "g-u1",
+        "name": "Nayla & Mama",
+        "phone": "081244556677",
+        "normalizedPhone": "6281244556677",
+        "group": "Teman TK",
+        "token": "nayla-01",
+        "waSentAt": "2026-12-11T08:08:00.241Z",
+        "firstOpenedAt": "2026-12-11T08:08:00.241Z",
+        "rsvpStatus": "hadir",
+        "pax": 2,
+        "wishMessage": "Happy birthday Alya ke-5! Nayla pasti datang bawa kado.",
+        "rsvpAt": "2026-12-11T08:08:00.241Z",
+        "envelopeConfirmed": false,
+        "envelopeAmount": 0,
+        "envelopeAccount": "",
+        "checkedInAt": null
+      }
+    ],
+    "orders": [],
+    "createdAt": "2026-12-11T08:08:00.241Z",
+    "updatedAt": "2026-12-11T08:08:00.241Z"
+  },
+  {
+    "id": "inv-syukuran-pak-budi",
+    "slug": "syukuran-pak-budi",
+    "tier": "premium",
+    "themeId": "noir-celebration",
+    "payload": {
+      "eventType": "ulang-tahun",
+      "eventLabel": "Syukuran 50 Tahun & Makan Malam",
+      "headline": "Budi Santoso, M.B.A.",
+      "coverImage": "https://placehold.co/1200x800/22252A/C8A464.svg?text=Potret%20Gala%20Dinner%2050th%0A(1200x800)",
+      "dressCode": "Smart Casual / Sentuhan Hitam & Emas",
+      "primaryPerson": {
+        "fullName": "Ir. Budi Santoso, M.B.A.",
+        "nickname": "Pak Budi",
+        "parentLine": "Bersama Ibu Ratih & Keluarga Besar Santoso",
+        "childOrder": "Golden Milestone 50th",
+        "photoUrl": "https://placehold.co/600x800/22252A/F4F1EA.svg?text=Portrait%20Pak%20Budi%0A(600x800)"
+      },
+      "eventDate": "2027-04-10",
+      "city": "Jakarta Pusat",
+      "openingGreeting": "Mengucap syukur atas perjalanan lima dekade penuh karya dan persahabatan. Kami mengundang kolega dan sahabat terdekat dalam jamuan makan malam intim.",
+      "quote": {
+        "text": "Usia adalah catatan waktu, namun sahabat dan keluarga adalah makna di setiap tahunnya.",
+        "source": "Budi Santoso"
+      },
+      "sessions": [
+        {
+          "id": "dinner",
+          "title": "Cocktail Reception & Makan Malam",
+          "date": "2027-04-10",
+          "startTime": "18:30",
+          "endTime": "21:30",
+          "timezone": "WIB",
+          "venueName": "The Hermitage Ballroom Menteng",
+          "address": "Jl. Cilacap No. 1, Menteng, Jakarta Pusat",
+          "mapsUrl": "https://maps.google.com/?q=The+Hermitage+Menteng+Jakarta"
+        }
+      ],
+      "stories": [],
+      "gallery": [
+        "https://placehold.co/800x600/22252A/C8A464.svg?text=Momen%20Kebersamaan%201%0A(800x600)",
+        "https://placehold.co/800x600/1B1D20/F4F1EA.svg?text=Momen%20Kebersamaan%202%0A(800x600)"
+      ],
+      "bankAccounts": [],
+      "musicTitle": "Jazz Malam Akustik",
+      "closingNote": "Kehadiran Anda di malam syukuran ini sudah merupakan hadiah terbaik bagi kami.",
+      "hostWhatsApp": "628118877665"
+    },
+    "guests": [
+      {
+        "id": "g-n1",
+        "name": "Direktur Utama PT Nusantara",
+        "phone": "081199001122",
+        "normalizedPhone": "6281199001122",
+        "group": "Kolega VIP",
+        "token": "vip-01",
+        "waSentAt": "2026-12-11T08:08:00.241Z",
+        "firstOpenedAt": "2026-12-11T08:08:00.241Z",
+        "rsvpStatus": "hadir",
+        "pax": 2,
+        "wishMessage": "Selamat ulang tahun ke-50 Pak Budi, sukses dan sehat selalu.",
+        "rsvpAt": "2026-12-11T08:08:00.241Z",
+        "envelopeConfirmed": false,
+        "envelopeAmount": 0,
+        "envelopeAccount": "",
+        "checkedInAt": null
+      }
+    ],
+    "orders": [],
+    "createdAt": "2026-12-11T08:08:00.241Z",
+    "updatedAt": "2026-12-11T08:08:00.241Z"
+  },
+  {
+    "id": "inv-pengajian-hendra",
+    "slug": "pengajian-keluarga-hendra",
+    "tier": "free",
+    "themeId": "swiss-editorial",
+    "payload": {
+      "eventType": "pengajian",
+      "eventLabel": "Pengajian & Walimatussafar Umrah",
+      "headline": "Keluarga H. Hendra Wijaya",
+      "coverImage": "https://placehold.co/1200x800/EFECE4/1F4E3D.svg?text=Banner%20Pengajian%20Keluarga%0A(1200x800)",
+      "dressCode": "Busana Muslim Rapi / Putih",
+      "primaryPerson": {
+        "fullName": "H. Hendra Wijaya & Hj. Ratna Sari",
+        "nickname": "Keluarga Wijaya",
+        "parentLine": "Mohon doa kelancaran ibadah ke Tanah Suci",
+        "childOrder": "Keberangkatan 20 Mei 2027",
+        "photoUrl": "https://placehold.co/600x800/EFECE4/141413.svg?text=Foto%20Keluarga%20Wijaya%0A(600x800)"
+      },
+      "eventDate": "2027-05-09",
+      "city": "Yogyakarta",
+      "openingGreeting": "Assalamu'alaikum Wr. Wb. Dengan memohon keikhlasan doa Bapak/Ibu/Saudara/i, kami mengundang kehadiran dalam acara pengajian dan pamitan keberangkatan ibadah umrah keluarga kami.",
+      "quote": {
+        "text": "Semoga Allah mempermudah setiap langkah ibadah, melimpahkan keselamatan, dan menerima amal kebaikan kita semua.",
+        "source": "Doa Safar"
+      },
+      "sessions": [
+        {
+          "id": "pengajian-pagi",
+          "title": "Pembacaan Yasin, Tausiyah & Doa Bersama",
+          "date": "2027-05-09",
+          "startTime": "09:00",
+          "endTime": "11:30",
+          "timezone": "WIB",
+          "venueName": "Pendopo Griya Palagan",
+          "address": "Jl. Palagan Tentara Pelajar KM 8, Sleman, Yogyakarta",
+          "mapsUrl": "https://maps.google.com/?q=Jalan+Palagan+Yogyakarta"
+        }
+      ],
+      "stories": [],
+      "gallery": [
+        "https://placehold.co/800x600/EFECE4/1F4E3D.svg?text=Foto%20Kebersamaan%20Keluarga%0A(800x600)"
+      ],
+      "bankAccounts": [],
+      "musicTitle": "Instrumen Tenang",
+      "closingNote": "Atas keikhlasan waktu dan doa restu Bapak/Ibu/Saudara/i, kami haturkan terima kasih.",
+      "hostWhatsApp": "628122778899"
+    },
+    "guests": [
+      {
+        "id": "g-p1",
+        "name": "Ustadz H. Mansur",
+        "phone": "081355667788",
+        "normalizedPhone": "6281355667788",
+        "group": "Tokoh Masyarakat",
+        "token": "mansur-01",
+        "waSentAt": "2026-12-11T08:08:00.241Z",
+        "firstOpenedAt": "2026-12-11T08:08:00.241Z",
+        "rsvpStatus": "hadir",
+        "pax": 1,
+        "wishMessage": "InsyaAllah hadir memimpin doa safar, semoga umrahnya mabrur.",
+        "rsvpAt": "2026-12-11T08:08:00.241Z",
+        "envelopeConfirmed": false,
+        "envelopeAmount": 0,
+        "envelopeAccount": "",
+        "checkedInAt": null
+      }
+    ],
+    "orders": [],
+    "createdAt": "2026-12-11T08:08:00.241Z",
+    "updatedAt": "2026-12-11T08:08:00.241Z"
+  }
+]
