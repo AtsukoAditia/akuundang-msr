@@ -42,12 +42,12 @@ interface ThemeStyleTokens {
 
 const THEME_TOKENS: Record<ThemeId, ThemeStyleTokens> = {
   "swiss-editorial": {
-    bg: "#FAF9F6",
+    bg: "#FDF6F3",
     surface: "#FFFFFF",
-    ink: "#141413",
-    muted: "#5C5B57",
-    border: "#DEDBD3",
-    accent: "#1F4E3D",
+    ink: "#2D161E",
+    muted: "#6B5058",
+    border: "#EEDFD9",
+    accent: "#9D174D",
     accentInk: "#FFFFFF",
     isDark: false,
     centered: false,
@@ -1373,7 +1373,7 @@ export default function ThemeRenderer({
               <button
                 type="button"
                 onClick={() => setLightboxImg(null)}
-                className="absolute -top-3 -right-3 bg-[#141413] text-white p-2 rounded-full"
+                className="absolute -top-3 -right-3 bg-[#2D161E] text-white p-2 rounded-full"
                 aria-label="Tutup foto"
               >
                 <X className="w-4 h-4" />

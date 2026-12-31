@@ -79,12 +79,12 @@ function BuatForm() {
 
   return (
     <div className="max-w-3xl mx-auto px-5 sm:px-8 py-12 space-y-8">
-      <div className="border-b border-[#DEDBD3] pb-6 space-y-2">
-        <div className="font-mono text-xs uppercase tracking-[0.2em] text-[#1F4E3D]">
+      <div className="border-b border-[#EEDFD9] pb-6 space-y-2">
+        <div className="font-mono text-xs uppercase tracking-[0.2em] text-[#9D174D]">
           Pembuatan Cepat
         </div>
         <h1 className="font-serif text-4xl">Buat Draf Undangan Baru</h1>
-        <p className="text-sm text-[#5C5B57]">
+        <p className="text-sm text-[#6B5058]">
           Mulai gratis dalam 30 detik. Anda bisa melengkapi jadwal, cerita, rekening
           amplop, dan daftar tamu di Dashboard Tuan Rumah.
         </p>
@@ -92,17 +92,17 @@ function BuatForm() {
 
       <form
         onSubmit={handleSubmit}
-        className="border border-[#DEDBD3] bg-white p-6 sm:p-8 space-y-6"
+        className="border border-[#EEDFD9] bg-white p-6 sm:p-8 space-y-6"
       >
         <div className="grid sm:grid-cols-2 gap-4">
           <div>
-            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1.5">
+            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1.5">
               Jenis Acara
             </label>
             <select
               value={eventType}
               onChange={(e) => setEventType(e.target.value as EventType)}
-              className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2.5 text-sm"
+              className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2.5 text-sm"
             >
               <option value="pernikahan">Pernikahan</option>
               <option value="aqiqah">Tasyakuran Aqiqah</option>
@@ -112,13 +112,13 @@ function BuatForm() {
           </div>
 
           <div>
-            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1.5">
+            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1.5">
               Tema Awal
             </label>
             <select
               value={themeId}
               onChange={(e) => setThemeId(e.target.value as ThemeId)}
-              className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2.5 text-sm"
+              className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2.5 text-sm"
             >
               {SAAS_THEMES.map((t) => (
                 <option key={t.id} value={t.id}>
@@ -131,7 +131,7 @@ function BuatForm() {
 
         <div className="grid sm:grid-cols-2 gap-4">
           <div>
-            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1.5">
+            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1.5">
               {eventType === "pernikahan" ? "Nama Mempelai Pria" : "Nama Tokoh / Anak"}
             </label>
             <input
@@ -149,13 +149,13 @@ function BuatForm() {
                 }
               }}
               placeholder="Contoh: Bagas Pratama"
-              className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2.5 text-sm"
+              className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2.5 text-sm"
             />
           </div>
 
           {eventType === "pernikahan" && (
             <div>
-              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1.5">
+              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1.5">
                 Nama Mempelai Wanita
               </label>
               <input
@@ -164,18 +164,18 @@ function BuatForm() {
                 value={secondaryName}
                 onChange={(e) => setSecondaryName(e.target.value)}
                 placeholder="Contoh: Nadia Putri"
-                className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2.5 text-sm"
+                className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2.5 text-sm"
               />
             </div>
           )}
         </div>
 
         <div>
-          <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1.5">
+          <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1.5">
             Tautan Undangan (Slug)
           </label>
-          <div className="flex items-center border border-[#DEDBD3] bg-[#FAF9F6]">
-            <span className="px-3 py-2.5 font-mono text-xs text-[#5C5B57] border-r border-[#DEDBD3]">
+          <div className="flex items-center border border-[#EEDFD9] bg-[#FDF6F3]">
+            <span className="px-3 py-2.5 font-mono text-xs text-[#6B5058] border-r border-[#EEDFD9]">
               akuundang.my.id/u/
             </span>
             <input
@@ -191,7 +191,7 @@ function BuatForm() {
 
         <div className="grid sm:grid-cols-3 gap-4">
           <div>
-            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1.5">
+            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1.5">
               Tanggal Acara
             </label>
             <input
@@ -199,11 +199,11 @@ function BuatForm() {
               required
               value={eventDate}
               onChange={(e) => setEventDate(e.target.value)}
-              className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2.5 text-sm"
+              className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2.5 text-sm"
             />
           </div>
           <div>
-            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1.5">
+            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1.5">
               Kota
             </label>
             <input
@@ -211,11 +211,11 @@ function BuatForm() {
               required
               value={city}
               onChange={(e) => setCity(e.target.value)}
-              className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2.5 text-sm"
+              className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2.5 text-sm"
             />
           </div>
           <div>
-            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1.5">
+            <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1.5">
               Nama Lokasi / Gedung
             </label>
             <input
@@ -223,7 +223,7 @@ function BuatForm() {
               required
               value={venueName}
               onChange={(e) => setVenueName(e.target.value)}
-              className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2.5 text-sm"
+              className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2.5 text-sm"
             />
           </div>
         </div>
@@ -237,7 +237,7 @@ function BuatForm() {
         <button
           type="submit"
           disabled={submitting}
-          className="w-full bg-[#141413] text-white py-3 px-5 font-mono text-xs uppercase tracking-widest inline-flex items-center justify-center gap-2 hover:bg-[#1F4E3D] transition-colors disabled:opacity-60"
+          className="w-full bg-[#2D161E] text-white py-3 px-5 font-mono text-xs uppercase tracking-widest inline-flex items-center justify-center gap-2 hover:bg-[#9D174D] transition-colors disabled:opacity-60"
         >
           {submitting ? "Membuat Draf..." : "Simpan Draf & Masuk ke Dashboard"}
           <ArrowRight className="w-4 h-4" />
@@ -249,7 +249,7 @@ function BuatForm() {
 
 export default function BuatPage() {
   return (
-    <div className="min-h-screen bg-[#FAF9F6] text-[#141413] flex flex-col">
+    <div className="min-h-screen bg-[#FDF6F3] text-[#2D161E] flex flex-col">
       <EditorialNav activePath="/buat" />
       <main className="flex-1">
         <React.Suspense fallback={<div className="p-8 text-sm">Memuat...</div>}>

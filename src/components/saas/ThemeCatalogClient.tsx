@@ -75,9 +75,9 @@ export default function ThemeCatalogClient({
 
   return (
     <div className="max-w-7xl mx-auto px-5 sm:px-8 py-12 space-y-10">
-      <div className="border-b border-[#DEDBD3] pb-8 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+      <div className="border-b border-[#EEDFD9] pb-8 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
         <div className="space-y-2 max-w-2xl">
-          <div className="font-mono text-xs uppercase tracking-[0.2em] text-[#1F4E3D]">
+          <div className="font-mono text-xs uppercase tracking-[0.2em] text-[#9D174D]">
             Katalog Tema
           </div>
           <h1 className="font-serif text-4xl sm:text-5xl">
@@ -85,22 +85,22 @@ export default function ThemeCatalogClient({
           </h1>
         </div>
         <div className="w-full lg:w-72">
-          <label className="block font-mono text-[10px] uppercase tracking-wider text-[#5C5B57] mb-1.5">
+          <label className="block font-mono text-[10px] uppercase tracking-wider text-[#6B5058] mb-1.5">
             Parameter Nama Tamu (?to=...)
           </label>
           <input
             type="text"
             value={previewGuest}
             onChange={(e) => setPreviewGuest(e.target.value)}
-            className="w-full border border-[#DEDBD3] bg-white px-3 py-2 text-sm focus:outline-none focus:border-[#1F4E3D]"
+            className="w-full border border-[#EEDFD9] bg-white px-3 py-2 text-sm focus:outline-none focus:border-[#9D174D]"
           />
         </div>
       </div>
 
       {/* Filters */}
-      <div className="grid md:grid-cols-3 gap-4 border border-[#DEDBD3] bg-white p-5">
+      <div className="grid md:grid-cols-3 gap-4 border border-[#EEDFD9] bg-white p-5">
         <div>
-          <div className="font-mono text-[10px] uppercase tracking-wider text-[#5C5B57] mb-2">
+          <div className="font-mono text-[10px] uppercase tracking-wider text-[#6B5058] mb-2">
             Jenis Acara
           </div>
           <div className="flex flex-wrap gap-1.5">
@@ -111,8 +111,8 @@ export default function ThemeCatalogClient({
                 onClick={() => setEventFilter(f.value)}
                 className={`px-2.5 py-1 font-mono text-[11px] border transition-colors ${
                   eventFilter === f.value
-                    ? "border-[#141413] bg-[#141413] text-white"
-                    : "border-[#DEDBD3] text-[#5C5B57] hover:border-[#141413]"
+                    ? "border-[#2D161E] bg-[#2D161E] text-white"
+                    : "border-[#EEDFD9] text-[#6B5058] hover:border-[#2D161E]"
                 }`}
               >
                 {f.label}
@@ -122,7 +122,7 @@ export default function ThemeCatalogClient({
         </div>
 
         <div>
-          <div className="font-mono text-[10px] uppercase tracking-wider text-[#5C5B57] mb-2">
+          <div className="font-mono text-[10px] uppercase tracking-wider text-[#6B5058] mb-2">
             Gaya Visual
           </div>
           <div className="flex flex-wrap gap-1.5">
@@ -133,8 +133,8 @@ export default function ThemeCatalogClient({
                 onClick={() => setStyleFilter(f.value)}
                 className={`px-2.5 py-1 font-mono text-[11px] border transition-colors ${
                   styleFilter === f.value
-                    ? "border-[#141413] bg-[#141413] text-white"
-                    : "border-[#DEDBD3] text-[#5C5B57] hover:border-[#141413]"
+                    ? "border-[#2D161E] bg-[#2D161E] text-white"
+                    : "border-[#EEDFD9] text-[#6B5058] hover:border-[#2D161E]"
                 }`}
               >
                 {f.label}
@@ -144,7 +144,7 @@ export default function ThemeCatalogClient({
         </div>
 
         <div>
-          <div className="font-mono text-[10px] uppercase tracking-wider text-[#5C5B57] mb-2">
+          <div className="font-mono text-[10px] uppercase tracking-wider text-[#6B5058] mb-2">
             Tier Paket
           </div>
           <div className="flex flex-wrap gap-1.5">
@@ -155,8 +155,8 @@ export default function ThemeCatalogClient({
                 onClick={() => setTierFilter(f.value)}
                 className={`px-2.5 py-1 font-mono text-[11px] border transition-colors ${
                   tierFilter === f.value
-                    ? "border-[#141413] bg-[#141413] text-white"
-                    : "border-[#DEDBD3] text-[#5C5B57] hover:border-[#141413]"
+                    ? "border-[#2D161E] bg-[#2D161E] text-white"
+                    : "border-[#EEDFD9] text-[#6B5058] hover:border-[#2D161E]"
                 }`}
               >
                 {f.label}
@@ -168,8 +168,8 @@ export default function ThemeCatalogClient({
 
       {/* Results */}
       {filtered.length === 0 ? (
-        <div className="border border-[#DEDBD3] bg-white p-10 text-center space-y-3">
-          <p className="text-sm text-[#5C5B57]">
+        <div className="border border-[#EEDFD9] bg-white p-10 text-center space-y-3">
+          <p className="text-sm text-[#6B5058]">
             Belum ada tema yang cocok dengan kombinasi filter tersebut.
           </p>
           <button
@@ -179,7 +179,7 @@ export default function ThemeCatalogClient({
               setStyleFilter("all");
               setTierFilter("all");
             }}
-            className="border border-[#141413] px-4 py-2 font-mono text-xs uppercase tracking-wider"
+            className="border border-[#2D161E] px-4 py-2 font-mono text-xs uppercase tracking-wider"
           >
             Reset Filter
           </button>
@@ -189,10 +189,10 @@ export default function ThemeCatalogClient({
           {filtered.map((theme) => (
             <div
               key={theme.id}
-              className="border border-[#DEDBD3] bg-white flex flex-col justify-between"
+              className="border border-[#EEDFD9] bg-white flex flex-col justify-between"
             >
               <div
-                className="h-48 p-6 border-b border-[#DEDBD3] flex flex-col justify-between"
+                className="h-48 p-6 border-b border-[#EEDFD9] flex flex-col justify-between"
                 style={{
                   backgroundColor: theme.palette.bg,
                   color: theme.palette.ink,
@@ -211,31 +211,31 @@ export default function ThemeCatalogClient({
               </div>
 
               <div className="p-6 space-y-4">
-                <p className="text-sm text-[#5C5B57] leading-relaxed">
+                <p className="text-sm text-[#6B5058] leading-relaxed">
                   {theme.description}
                 </p>
                 <div className="flex flex-wrap gap-1.5">
                   {theme.eventTypes.map((ev) => (
                     <span
                       key={ev}
-                      className="border border-[#DEDBD3] px-2 py-0.5 font-mono text-[10px] uppercase text-[#5C5B57]"
+                      className="border border-[#EEDFD9] px-2 py-0.5 font-mono text-[10px] uppercase text-[#6B5058]"
                     >
                       {ev}
                     </span>
                   ))}
                 </div>
-                <div className="pt-3 border-t border-[#DEDBD3] flex items-center justify-between gap-2">
+                <div className="pt-3 border-t border-[#EEDFD9] flex items-center justify-between gap-2">
                   <button
                     type="button"
                     onClick={() => setActivePreview(theme)}
-                    className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-wider text-[#1F4E3D] hover:underline"
+                    className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-wider text-[#9D174D] hover:underline"
                   >
                     <Eye className="w-3.5 h-3.5" />
                     Pratinjau Live
                   </button>
                   <Link
                     href={`/buat?theme=${theme.id}`}
-                    className="bg-[#141413] text-white px-3.5 py-2 font-mono text-[11px] uppercase tracking-wider hover:bg-[#1F4E3D] transition-colors"
+                    className="bg-[#2D161E] text-white px-3.5 py-2 font-mono text-[11px] uppercase tracking-wider hover:bg-[#9D174D] transition-colors"
                   >
                     Gunakan Tema
                   </Link>
@@ -249,8 +249,8 @@ export default function ThemeCatalogClient({
       {/* Live Preview Modal */}
       {activePreview && previewInvitation && (
         <div className="fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4">
-          <div className="bg-white border border-[#141413] w-full max-w-4xl max-h-[90vh] flex flex-col">
-            <div className="border-b border-[#DEDBD3] px-5 py-3 flex items-center justify-between bg-[#FAF9F6]">
+          <div className="bg-white border border-[#2D161E] w-full max-w-4xl max-h-[90vh] flex flex-col">
+            <div className="border-b border-[#EEDFD9] px-5 py-3 flex items-center justify-between bg-[#FDF6F3]">
               <div className="font-mono text-xs">
                 Pratinjau: <strong>{activePreview.name}</strong> · ?to=
                 {previewGuest || "Tamu Undangan"}
@@ -260,14 +260,14 @@ export default function ThemeCatalogClient({
                   href={`/u/${previewInvitation.slug}?theme=${activePreview.id}&to=${encodeURIComponent(
                     previewGuest || "Tamu Undangan"
                   )}`}
-                  className="font-mono text-xs text-[#1F4E3D] hover:underline"
+                  className="font-mono text-xs text-[#9D174D] hover:underline"
                 >
                   Buka Halaman Penuh →
                 </Link>
                 <button
                   type="button"
                   onClick={() => setActivePreview(null)}
-                  className="p-1 text-[#141413] hover:opacity-70"
+                  className="p-1 text-[#2D161E] hover:opacity-70"
                   aria-label="Tutup pratinjau"
                 >
                   <X className="w-4 h-4" />

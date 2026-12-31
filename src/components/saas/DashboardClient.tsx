@@ -128,10 +128,10 @@ export default function DashboardClient({
   if (!current) {
     return (
       <div className="max-w-4xl mx-auto p-8 text-center space-y-4">
-        <p className="text-sm text-[#5C5B57]">Belum ada draf undangan.</p>
+        <p className="text-sm text-[#6B5058]">Belum ada draf undangan.</p>
         <Link
           href="/buat"
-          className="inline-block bg-[#141413] text-white px-4 py-2 font-mono text-xs uppercase tracking-wider"
+          className="inline-block bg-[#2D161E] text-white px-4 py-2 font-mono text-xs uppercase tracking-wider"
         >
           Buat Draf Baru
         </Link>
@@ -395,13 +395,13 @@ export default function DashboardClient({
   return (
     <div className="max-w-7xl mx-auto px-5 sm:px-8 py-8 space-y-8">
       {/* Top Bar */}
-      <div className="border-b border-[#DEDBD3] pb-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+      <div className="border-b border-[#EEDFD9] pb-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div className="space-y-1">
           <div className="flex items-center gap-3">
-            <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#1F4E3D]">
+            <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#9D174D]">
               Dashboard Tuan Rumah
             </span>
-            <span className="border border-[#1F4E3D] px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-[#1F4E3D]">
+            <span className="border border-[#9D174D] px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-[#9D174D]">
               Paket {plan.name}
             </span>
           </div>
@@ -412,7 +412,7 @@ export default function DashboardClient({
                 const found = invitations.find((i) => i.id === e.target.value);
                 if (found) syncSelected(found);
               }}
-              className="w-full sm:w-auto max-w-full min-w-0 font-serif text-xl sm:text-3xl bg-transparent border-b border-[#141413] pr-6 py-1 focus:outline-none truncate"
+              className="w-full sm:w-auto max-w-full min-w-0 font-serif text-xl sm:text-3xl bg-transparent border-b border-[#2D161E] pr-6 py-1 focus:outline-none truncate"
             >
               {invitations.map((inv) => (
                 <option key={inv.id} value={inv.id}>
@@ -423,7 +423,7 @@ export default function DashboardClient({
             <Link
               href={`/u/${current.slug}`}
               target="_blank"
-              className="inline-flex items-center gap-1.5 border border-[#DEDBD3] bg-white px-3 py-1.5 font-mono text-xs hover:border-[#141413]"
+              className="inline-flex items-center gap-1.5 border border-[#EEDFD9] bg-white px-3 py-1.5 font-mono text-xs hover:border-[#2D161E]"
             >
               Lihat Undangan
               <ExternalLink className="w-3.5 h-3.5" />
@@ -435,7 +435,7 @@ export default function DashboardClient({
           <button
             type="button"
             onClick={handleExportCsv}
-            className="inline-flex items-center gap-1.5 border border-[#DEDBD3] bg-white px-3 py-2 font-mono text-xs hover:border-[#141413]"
+            className="inline-flex items-center gap-1.5 border border-[#EEDFD9] bg-white px-3 py-2 font-mono text-xs hover:border-[#2D161E]"
           >
             <Download className="w-3.5 h-3.5" />
             Ekspor CSV
@@ -443,7 +443,7 @@ export default function DashboardClient({
           <button
             type="button"
             onClick={() => window.print()}
-            className="inline-flex items-center gap-1.5 border border-[#DEDBD3] bg-white px-3 py-2 font-mono text-xs hover:border-[#141413]"
+            className="inline-flex items-center gap-1.5 border border-[#EEDFD9] bg-white px-3 py-2 font-mono text-xs hover:border-[#2D161E]"
           >
             <Printer className="w-3.5 h-3.5" />
             Cetak Rekap
@@ -452,57 +452,57 @@ export default function DashboardClient({
       </div>
 
       {/* Metrics Grid */}
-      <div className="grid grid-cols-2 md:grid-cols-5 border-t border-l border-[#DEDBD3]">
-        <div className="border-r border-b border-[#DEDBD3] bg-white p-4">
-          <div className="font-mono text-[10px] uppercase tracking-wider text-[#5C5B57]">
+      <div className="grid grid-cols-2 md:grid-cols-5 border-t border-l border-[#EEDFD9]">
+        <div className="border-r border-b border-[#EEDFD9] bg-white p-4">
+          <div className="font-mono text-[10px] uppercase tracking-wider text-[#6B5058]">
             Total Tamu
           </div>
           <div className="font-mono text-2xl mt-1">
             {totalGuests}
             {plan.maxGuests ? (
-              <span className="text-xs text-[#5C5B57]"> / {plan.maxGuests}</span>
+              <span className="text-xs text-[#6B5058]"> / {plan.maxGuests}</span>
             ) : null}
           </div>
         </div>
-        <div className="border-r border-b border-[#DEDBD3] bg-white p-4">
-          <div className="font-mono text-[10px] uppercase tracking-wider text-[#5C5B57]">
+        <div className="border-r border-b border-[#EEDFD9] bg-white p-4">
+          <div className="font-mono text-[10px] uppercase tracking-wider text-[#6B5058]">
             WA Terkirim / Dibuka
           </div>
           <div className="font-mono text-2xl mt-1">
             {waSentCount}{" "}
-            <span className="text-sm text-[#1F4E3D]">/ {openedCount}</span>
+            <span className="text-sm text-[#9D174D]">/ {openedCount}</span>
           </div>
         </div>
-        <div className="border-r border-b border-[#DEDBD3] bg-white p-4">
-          <div className="font-mono text-[10px] uppercase tracking-wider text-[#5C5B57]">
+        <div className="border-r border-b border-[#EEDFD9] bg-white p-4">
+          <div className="font-mono text-[10px] uppercase tracking-wider text-[#6B5058]">
             RSVP Hadir
           </div>
           <div className="font-mono text-2xl mt-1">
             {hadirGuests.length}{" "}
-            <span className="text-xs text-[#5C5B57]">({totalPax} pax)</span>
+            <span className="text-xs text-[#6B5058]">({totalPax} pax)</span>
           </div>
         </div>
-        <div className="border-r border-b border-[#DEDBD3] bg-white p-4">
-          <div className="font-mono text-[10px] uppercase tracking-wider text-[#5C5B57]">
+        <div className="border-r border-b border-[#EEDFD9] bg-white p-4">
+          <div className="font-mono text-[10px] uppercase tracking-wider text-[#6B5058]">
             Rekap Amplop
           </div>
           <div className="font-mono text-xl mt-1">
             {formatRupiah(totalEnvelope)}
           </div>
         </div>
-        <div className="border-r border-b border-[#DEDBD3] bg-white p-4 col-span-2 md:col-span-1">
-          <div className="font-mono text-[10px] uppercase tracking-wider text-[#5C5B57]">
+        <div className="border-r border-b border-[#EEDFD9] bg-white p-4 col-span-2 md:col-span-1">
+          <div className="font-mono text-[10px] uppercase tracking-wider text-[#6B5058]">
             Check-In Hari-H
           </div>
           <div className="font-mono text-2xl mt-1">
             {checkedInCount}{" "}
-            <span className="text-xs text-[#5C5B57]">tamu</span>
+            <span className="text-xs text-[#6B5058]">tamu</span>
           </div>
         </div>
       </div>
 
       {notice && (
-        <div className="border border-[#1F4E3D] bg-white px-4 py-3 text-xs text-[#1F4E3D] flex items-center justify-between">
+        <div className="border border-[#9D174D] bg-white px-4 py-3 text-xs text-[#9D174D] flex items-center justify-between">
           <span>{notice}</span>
           <button
             type="button"
@@ -515,7 +515,7 @@ export default function DashboardClient({
       )}
 
       {/* Navigation Tabs */}
-      <div className="flex overflow-x-auto border-b border-[#DEDBD3] gap-2 no-scrollbar">
+      <div className="flex overflow-x-auto border-b border-[#EEDFD9] gap-2 no-scrollbar">
         {(
           [
             { id: "tamu", label: "01. Tamu, WA & RSVP" },
@@ -530,8 +530,8 @@ export default function DashboardClient({
             onClick={() => setTab(item.id)}
             className={`px-4 py-3 font-mono text-xs uppercase tracking-wider border-b-2 whitespace-nowrap shrink-0 transition-colors ${
               tab === item.id
-                ? "border-[#141413] text-[#141413] font-medium"
-                : "border-transparent text-[#5C5B57] hover:text-[#141413]"
+                ? "border-[#2D161E] text-[#2D161E] font-medium"
+                : "border-transparent text-[#6B5058] hover:text-[#2D161E]"
             }`}
           >
             {item.label}
@@ -545,10 +545,10 @@ export default function DashboardClient({
           <div className="grid lg:grid-cols-12 gap-6">
             <form
               onSubmit={handleAddGuest}
-              className="lg:col-span-8 border border-[#DEDBD3] bg-white p-5 grid sm:grid-cols-4 gap-3 items-end"
+              className="lg:col-span-8 border border-[#EEDFD9] bg-white p-5 grid sm:grid-cols-4 gap-3 items-end"
             >
               <div className="sm:col-span-1">
-                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#5C5B57] mb-1">
+                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#6B5058] mb-1">
                   Nama Tamu
                 </label>
                 <input
@@ -557,11 +557,11 @@ export default function DashboardClient({
                   value={guestName}
                   onChange={(e) => setGuestName(e.target.value)}
                   placeholder="Ibu Dewi"
-                  className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2 text-sm"
+                  className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2 text-sm"
                 />
               </div>
               <div className="sm:col-span-1">
-                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#5C5B57] mb-1">
+                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#6B5058] mb-1">
                   Nomor WA (08 / 628)
                 </label>
                 <input
@@ -569,38 +569,38 @@ export default function DashboardClient({
                   value={guestPhone}
                   onChange={(e) => setGuestPhone(e.target.value)}
                   placeholder="081234567890"
-                  className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2 text-sm font-mono"
+                  className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2 text-sm font-mono"
                 />
               </div>
               <div className="sm:col-span-1">
-                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#5C5B57] mb-1">
+                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#6B5058] mb-1">
                   Grup
                 </label>
                 <input
                   type="text"
                   value={guestGroup}
                   onChange={(e) => setGuestGroup(e.target.value)}
-                  className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2 text-sm"
+                  className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2 text-sm"
                 />
               </div>
               <button
                 type="submit"
-                className="bg-[#141413] text-white py-2 px-4 font-mono text-xs uppercase tracking-wider inline-flex items-center justify-center gap-1.5 hover:bg-[#1F4E3D]"
+                className="bg-[#2D161E] text-white py-2 px-4 font-mono text-xs uppercase tracking-wider inline-flex items-center justify-center gap-1.5 hover:bg-[#9D174D]"
               >
                 <UserPlus className="w-3.5 h-3.5" />
                 Tambah
               </button>
             </form>
 
-            <div className="lg:col-span-4 border border-[#DEDBD3] bg-white p-5 flex flex-col justify-between gap-3">
-              <div className="text-xs text-[#5C5B57]">
+            <div className="lg:col-span-4 border border-[#EEDFD9] bg-white p-5 flex flex-col justify-between gap-3">
+              <div className="text-xs text-[#6B5058]">
                 Punya daftar tamu di Excel/Spreadsheet? Tempel CSV berformat{" "}
-                <code className="font-mono text-[#141413]">nama,nomor,grup</code>.
+                <code className="font-mono text-[#2D161E]">nama,nomor,grup</code>.
               </div>
               <button
                 type="button"
                 onClick={() => setShowCsvBox((v) => !v)}
-                className="border border-[#141413] py-2 px-3 font-mono text-xs uppercase tracking-wider inline-flex items-center justify-center gap-1.5 hover:bg-[#141413] hover:text-white"
+                className="border border-[#2D161E] py-2 px-3 font-mono text-xs uppercase tracking-wider inline-flex items-center justify-center gap-1.5 hover:bg-[#2D161E] hover:text-white"
               >
                 <Upload className="w-3.5 h-3.5" />
                 {showCsvBox ? "Tutup Impor CSV" : "Impor Massal CSV"}
@@ -609,18 +609,18 @@ export default function DashboardClient({
           </div>
 
           {showCsvBox && (
-            <div className="border border-[#141413] bg-white p-5 space-y-3">
+            <div className="border border-[#2D161E] bg-white p-5 space-y-3">
               <textarea
                 rows={4}
                 value={csvText}
                 onChange={(e) => setCsvText(e.target.value)}
                 placeholder={`Nama,Nomor WA,Grup\nBudi Santoso,08123456789,Rekan Kantor\nSari Wulandari,08567890123,Sahabat`}
-                className="w-full border border-[#DEDBD3] bg-[#FAF9F6] p-3 font-mono text-xs"
+                className="w-full border border-[#EEDFD9] bg-[#FDF6F3] p-3 font-mono text-xs"
               />
               <button
                 type="button"
                 onClick={handleImportCsv}
-                className="bg-[#1F4E3D] text-white px-4 py-2 font-mono text-xs uppercase tracking-wider"
+                className="bg-[#9D174D] text-white px-4 py-2 font-mono text-xs uppercase tracking-wider"
               >
                 Proses Impor CSV
               </button>
@@ -630,13 +630,13 @@ export default function DashboardClient({
           {/* Filter Bar */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div className="relative w-full sm:w-80">
-              <Search className="w-4 h-4 text-[#5C5B57] absolute left-3 top-2.5" />
+              <Search className="w-4 h-4 text-[#6B5058] absolute left-3 top-2.5" />
               <input
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Cari nama, grup, nomor, token..."
-                className="w-full border border-[#DEDBD3] bg-white pl-9 pr-3 py-2 text-sm"
+                className="w-full border border-[#EEDFD9] bg-white pl-9 pr-3 py-2 text-sm"
               />
             </div>
             <div className="flex flex-wrap gap-1.5">
@@ -653,8 +653,8 @@ export default function DashboardClient({
                   onClick={() => setRsvpFilter(f.val)}
                   className={`px-3 py-1.5 font-mono text-[11px] border ${
                     rsvpFilter === f.val
-                      ? "border-[#141413] bg-[#141413] text-white"
-                      : "border-[#DEDBD3] bg-white text-[#5C5B57]"
+                      ? "border-[#2D161E] bg-[#2D161E] text-white"
+                      : "border-[#EEDFD9] bg-white text-[#6B5058]"
                   }`}
                 >
                   {f.label}
@@ -664,10 +664,10 @@ export default function DashboardClient({
           </div>
 
           {/* Guest Table */}
-          <div className="border border-[#DEDBD3] bg-white overflow-x-auto">
+          <div className="border border-[#EEDFD9] bg-white overflow-x-auto">
             <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="border-b border-[#DEDBD3] bg-[#FAF9F6] font-mono text-[10px] uppercase tracking-wider text-[#5C5B57]">
+                <tr className="border-b border-[#EEDFD9] bg-[#FDF6F3] font-mono text-[10px] uppercase tracking-wider text-[#6B5058]">
                   <th className="p-3">Tamu &amp; Grup</th>
                   <th className="p-3">WA (628)</th>
                   <th className="p-3">Status Link</th>
@@ -676,7 +676,7 @@ export default function DashboardClient({
                   <th className="p-3 text-right">Aksi</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#DEDBD3]">
+              <tbody className="divide-y divide-[#EEDFD9]">
                 {filteredGuests.map((g) => {
                   const link = buildGuestInviteUrl(
                     originUrl,
@@ -685,25 +685,25 @@ export default function DashboardClient({
                     g.token
                   );
                   return (
-                    <tr key={g.id} className="hover:bg-[#FAF9F6]/60">
+                    <tr key={g.id} className="hover:bg-[#FDF6F3]/60">
                       <td className="p-3">
-                        <div className="font-medium text-[#141413]">{g.name}</div>
-                        <div className="font-mono text-[11px] text-[#5C5B57]">
+                        <div className="font-medium text-[#2D161E]">{g.name}</div>
+                        <div className="font-mono text-[11px] text-[#6B5058]">
                           {g.group} · #{g.token}
                         </div>
                       </td>
-                      <td className="p-3 font-mono text-xs text-[#5C5B57]">
+                      <td className="p-3 font-mono text-xs text-[#6B5058]">
                         {g.normalizedPhone || "—"}
                       </td>
                       <td className="p-3 font-mono text-[11px]">
                         <div>
                           {g.waSentAt ? (
-                            <span className="text-[#1F4E3D]">WA Terkirim</span>
+                            <span className="text-[#9D174D]">WA Terkirim</span>
                           ) : (
-                            <span className="text-[#5C5B57]">Belum dikirim</span>
+                            <span className="text-[#6B5058]">Belum dikirim</span>
                           )}
                         </div>
-                        <div className="text-[#5C5B57]">
+                        <div className="text-[#6B5058]">
                           {g.firstOpenedAt ? "Sudah dibuka" : "Belum dibuka"}
                         </div>
                       </td>
@@ -721,7 +721,7 @@ export default function DashboardClient({
                           <button
                             type="button"
                             onClick={() => handleSendWa(g.id)}
-                            className="border border-[#1F4E3D] text-[#1F4E3D] px-2.5 py-1 font-mono text-[11px] inline-flex items-center gap-1 hover:bg-[#1F4E3D] hover:text-white"
+                            className="border border-[#9D174D] text-[#9D174D] px-2.5 py-1 font-mono text-[11px] inline-flex items-center gap-1 hover:bg-[#9D174D] hover:text-white"
                             title="Buka WhatsApp & tandai terkirim"
                           >
                             <MessageSquare className="w-3 h-3" />
@@ -734,7 +734,7 @@ export default function DashboardClient({
                               setCopiedToken(g.token);
                               setTimeout(() => setCopiedToken(null), 1500);
                             }}
-                            className="border border-[#DEDBD3] px-2.5 py-1 font-mono text-[11px] inline-flex items-center gap-1 hover:border-[#141413]"
+                            className="border border-[#EEDFD9] px-2.5 py-1 font-mono text-[11px] inline-flex items-center gap-1 hover:border-[#2D161E]"
                           >
                             {copiedToken === g.token ? (
                               <Check className="w-3 h-3" />
@@ -746,7 +746,7 @@ export default function DashboardClient({
                           <button
                             type="button"
                             onClick={() => handleDeleteGuest(g.id)}
-                            className="border border-[#DEDBD3] p-1.5 text-[#5C5B57] hover:text-red-700 hover:border-red-300"
+                            className="border border-[#EEDFD9] p-1.5 text-[#6B5058] hover:text-red-700 hover:border-red-300"
                             aria-label="Hapus tamu"
                           >
                             <Trash2 className="w-3.5 h-3.5" />
@@ -766,10 +766,10 @@ export default function DashboardClient({
       {tab === "editor" && (
         <form
           onSubmit={handleSaveEditor}
-          className="border border-[#DEDBD3] bg-white p-6 sm:p-8 space-y-6"
+          className="border border-[#EEDFD9] bg-white p-6 sm:p-8 space-y-6"
         >
           <div className="space-y-2">
-            <label className="block font-mono text-xs uppercase tracking-wider text-[#1F4E3D]">
+            <label className="block font-mono text-xs uppercase tracking-wider text-[#9D174D]">
               Pilih Tema (Data Tamu &amp; RSVP Tidak Akan Hilang)
             </label>
             <div className="grid md:grid-cols-3 gap-4">
@@ -780,17 +780,17 @@ export default function DashboardClient({
                   onClick={() => setEditorTheme(t.id)}
                   className={`border p-4 text-left transition-colors ${
                     editorTheme === t.id
-                      ? "border-[#1F4E3D] bg-[#FAF9F6]"
-                      : "border-[#DEDBD3] hover:border-[#141413]"
+                      ? "border-[#9D174D] bg-[#FDF6F3]"
+                      : "border-[#EEDFD9] hover:border-[#2D161E]"
                   }`}
                 >
                   <div className="flex items-center justify-between">
                     <span className="font-serif text-lg">{t.name}</span>
                     {editorTheme === t.id && (
-                      <Check className="w-4 h-4 text-[#1F4E3D]" />
+                      <Check className="w-4 h-4 text-[#9D174D]" />
                     )}
                   </div>
-                  <div className="font-mono text-[10px] uppercase text-[#5C5B57] mt-1">
+                  <div className="font-mono text-[10px] uppercase text-[#6B5058] mt-1">
                     {t.style} · {t.minTier === "free" ? "Gratis" : `Min. ${t.minTier}`}
                   </div>
                 </button>
@@ -800,61 +800,61 @@ export default function DashboardClient({
 
           <div className="grid sm:grid-cols-3 gap-4">
             <div className="sm:col-span-1">
-              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1">
+              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1">
                 Judul Utama / Mempelai
               </label>
               <input
                 type="text"
                 value={editorHeadline}
                 onChange={(e) => setEditorHeadline(e.target.value)}
-                className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2 text-sm"
+                className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2 text-sm"
               />
             </div>
             <div>
-              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1">
+              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1">
                 Tanggal Utama
               </label>
               <input
                 type="date"
                 value={editorDate}
                 onChange={(e) => setEditorDate(e.target.value)}
-                className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2 text-sm"
+                className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2 text-sm"
               />
             </div>
             <div>
-              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1">
+              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1">
                 Kota
               </label>
               <input
                 type="text"
                 value={editorCity}
                 onChange={(e) => setEditorCity(e.target.value)}
-                className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2 text-sm"
+                className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2 text-sm"
               />
             </div>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
-              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1">
+              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1">
                 Kalimat Pembuka
               </label>
               <textarea
                 rows={3}
                 value={editorGreeting}
                 onChange={(e) => setEditorGreeting(e.target.value)}
-                className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2 text-sm"
+                className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2 text-sm"
               />
             </div>
             <div>
-              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#5C5B57] mb-1">
+              <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B5058] mb-1">
                 Catatan Penutup
               </label>
               <textarea
                 rows={3}
                 value={editorClosing}
                 onChange={(e) => setEditorClosing(e.target.value)}
-                className="w-full border border-[#DEDBD3] bg-[#FAF9F6] px-3 py-2 text-sm"
+                className="w-full border border-[#EEDFD9] bg-[#FDF6F3] px-3 py-2 text-sm"
               />
             </div>
           </div>
@@ -862,7 +862,7 @@ export default function DashboardClient({
           <button
             type="submit"
             disabled={savingEditor}
-            className="bg-[#141413] text-white px-6 py-2.5 font-mono text-xs uppercase tracking-wider hover:bg-[#1F4E3D] disabled:opacity-60"
+            className="bg-[#2D161E] text-white px-6 py-2.5 font-mono text-xs uppercase tracking-wider hover:bg-[#9D174D] disabled:opacity-60"
           >
             {savingEditor ? "Menyimpan..." : "Simpan Perubahan Konten & Tema"}
           </button>
@@ -882,7 +882,7 @@ export default function DashboardClient({
               <button
                 type="button"
                 onClick={() => setTab("upgrade")}
-                className="bg-[#141413] text-white px-3 py-1.5 font-mono text-[11px] uppercase"
+                className="bg-[#2D161E] text-white px-3 py-1.5 font-mono text-[11px] uppercase"
               >
                 Lihat Upgrade Premium
               </button>
@@ -890,13 +890,13 @@ export default function DashboardClient({
           )}
 
           <div className="relative max-w-md">
-            <Search className="w-4 h-4 text-[#5C5B57] absolute left-3 top-3" />
+            <Search className="w-4 h-4 text-[#6B5058] absolute left-3 top-3" />
             <input
               type="text"
               value={checkinQuery}
               onChange={(e) => setCheckinQuery(e.target.value)}
               placeholder="Ketik nama tamu atau kode token untuk check-in..."
-              className="w-full border border-[#141413] bg-white pl-9 pr-3 py-2.5 text-sm"
+              className="w-full border border-[#2D161E] bg-white pl-9 pr-3 py-2.5 text-sm"
             />
           </div>
 
@@ -906,11 +906,11 @@ export default function DashboardClient({
               return (
                 <div
                   key={g.id}
-                  className="border border-[#DEDBD3] bg-white p-4 flex items-center justify-between gap-4"
+                  className="border border-[#EEDFD9] bg-white p-4 flex items-center justify-between gap-4"
                 >
                   <div>
                     <div className="font-medium text-base">{g.name}</div>
-                    <div className="font-mono text-xs text-[#5C5B57]">
+                    <div className="font-mono text-xs text-[#6B5058]">
                       {g.group} · #{g.token} · RSVP {g.rsvpStatus} ({g.pax} pax)
                     </div>
                   </div>
@@ -919,8 +919,8 @@ export default function DashboardClient({
                     onClick={() => handleCheckInToggle(g.id, checked)}
                     className={`px-3.5 py-2 font-mono text-xs uppercase tracking-wider inline-flex items-center gap-1.5 border ${
                       checked
-                        ? "border-[#1F4E3D] bg-[#1F4E3D] text-white"
-                        : "border-[#141413] text-[#141413] hover:bg-[#141413] hover:text-white"
+                        ? "border-[#9D174D] bg-[#9D174D] text-white"
+                        : "border-[#2D161E] text-[#2D161E] hover:bg-[#2D161E] hover:text-white"
                     }`}
                   >
                     <UserCheck className="w-3.5 h-3.5" />
@@ -936,9 +936,9 @@ export default function DashboardClient({
       {/* TAB 4: PAKET & UPGRADE TIER */}
       {tab === "upgrade" && (
         <div className="space-y-6">
-          <div className="border border-[#DEDBD3] bg-white p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="border border-[#EEDFD9] bg-white p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
-              <div className="font-mono text-xs uppercase tracking-wider text-[#5C5B57]">
+              <div className="font-mono text-xs uppercase tracking-wider text-[#6B5058]">
                 Paket Aktif Saat Ini
               </div>
               <div className="font-serif text-3xl mt-1">
@@ -946,7 +946,7 @@ export default function DashboardClient({
               </div>
             </div>
             <div className="flex items-center gap-2">
-              <span className="font-mono text-xs text-[#5C5B57]">Metode:</span>
+              <span className="font-mono text-xs text-[#6B5058]">Metode:</span>
               {(["qris", "bca", "mandiri"] as const).map((m) => (
                 <button
                   key={m}
@@ -954,8 +954,8 @@ export default function DashboardClient({
                   onClick={() => setUpgradeMethod(m)}
                   className={`px-3 py-1.5 font-mono text-xs uppercase border ${
                     upgradeMethod === m
-                      ? "border-[#141413] bg-[#141413] text-white"
-                      : "border-[#DEDBD3] bg-[#FAF9F6]"
+                      ? "border-[#2D161E] bg-[#2D161E] text-white"
+                      : "border-[#EEDFD9] bg-[#FDF6F3]"
                   }`}
                 >
                   {m}
@@ -965,9 +965,9 @@ export default function DashboardClient({
           </div>
 
           {activeOrder && (
-            <div className="border border-[#1F4E3D] bg-white p-6 space-y-4">
-              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#DEDBD3] pb-3">
-                <span className="font-mono text-xs uppercase tracking-wider text-[#1F4E3D]">
+            <div className="border border-[#9D174D] bg-white p-6 space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#EEDFD9] pb-3">
+                <span className="font-mono text-xs uppercase tracking-wider text-[#9D174D]">
                   Menunggu Pembayaran · {activeOrder.id}
                 </span>
                 <span className="font-mono text-xs uppercase">
@@ -976,18 +976,18 @@ export default function DashboardClient({
               </div>
               <div className="grid sm:grid-cols-3 gap-4 font-mono text-xs">
                 <div>
-                  <div className="text-[#5C5B57]">Selisih Paket</div>
+                  <div className="text-[#6B5058]">Selisih Paket</div>
                   <div className="text-base mt-1">
                     {formatRupiah(activeOrder.amountDue)}
                   </div>
                 </div>
                 <div>
-                  <div className="text-[#5C5B57]">Kode Unik</div>
+                  <div className="text-[#6B5058]">Kode Unik</div>
                   <div className="text-base mt-1">+{activeOrder.uniqueCode}</div>
                 </div>
                 <div>
-                  <div className="text-[#5C5B57]">Total Transfer</div>
-                  <div className="text-lg font-bold text-[#1F4E3D] mt-1">
+                  <div className="text-[#6B5058]">Total Transfer</div>
+                  <div className="text-lg font-bold text-[#9D174D] mt-1">
                     {formatRupiah(activeOrder.totalPayable)}
                   </div>
                 </div>
@@ -995,7 +995,7 @@ export default function DashboardClient({
               <button
                 type="button"
                 onClick={() => handleConfirmUpgrade(activeOrder.id)}
-                className="bg-[#1F4E3D] text-white px-5 py-2.5 font-mono text-xs uppercase tracking-wider inline-flex items-center gap-2"
+                className="bg-[#9D174D] text-white px-5 py-2.5 font-mono text-xs uppercase tracking-wider inline-flex items-center gap-2"
               >
                 <CheckCircle2 className="w-4 h-4" />
                 Simulasi Verifikasi Pembayaran (Aktifkan Tier)
@@ -1012,10 +1012,10 @@ export default function DashboardClient({
               return (
                 <div
                   key={target.id}
-                  className="border border-[#DEDBD3] bg-white p-5 flex flex-col justify-between gap-5"
+                  className="border border-[#EEDFD9] bg-white p-5 flex flex-col justify-between gap-5"
                 >
                   <div className="space-y-2">
-                    <div className="font-mono text-xs uppercase tracking-wider text-[#1F4E3D]">
+                    <div className="font-mono text-xs uppercase tracking-wider text-[#9D174D]">
                       {target.name}
                     </div>
                     <div className="font-serif text-2xl">
@@ -1024,29 +1024,29 @@ export default function DashboardClient({
                         : target.priceLabel}
                     </div>
                     {calc.canUpgrade && calc.creditApplied > 0 && (
-                      <div className="font-mono text-[11px] text-[#5C5B57]">
+                      <div className="font-mono text-[11px] text-[#6B5058]">
                         Harga {formatRupiah(calc.targetPrice)} − kredit{" "}
                         {formatRupiah(calc.creditApplied)}
                       </div>
                     )}
-                    <p className="text-xs text-[#5C5B57] pt-2">
+                    <p className="text-xs text-[#6B5058] pt-2">
                       {target.summary}
                     </p>
                   </div>
 
                   {isCurrent ? (
-                    <div className="border border-[#1F4E3D] py-2 text-center font-mono text-xs uppercase text-[#1F4E3D]">
+                    <div className="border border-[#9D174D] py-2 text-center font-mono text-xs uppercase text-[#9D174D]">
                       Paket Aktif
                     </div>
                   ) : isLower ? (
-                    <div className="border border-[#DEDBD3] py-2 text-center font-mono text-xs uppercase text-[#5C5B57]">
+                    <div className="border border-[#EEDFD9] py-2 text-center font-mono text-xs uppercase text-[#6B5058]">
                       Sudah Tercakup
                     </div>
                   ) : (
                     <button
                       type="button"
                       onClick={() => handleCreateUpgrade(target.id)}
-                      className="bg-[#141413] text-white py-2 px-3 font-mono text-xs uppercase tracking-wider hover:bg-[#1F4E3D]"
+                      className="bg-[#2D161E] text-white py-2 px-3 font-mono text-xs uppercase tracking-wider hover:bg-[#9D174D]"
                     >
                       Upgrade ke {target.name}
                     </button>

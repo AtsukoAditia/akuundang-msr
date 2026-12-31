@@ -19,7 +19,7 @@ export default async function DashboardPage({ searchParams }: PageProps) {
     : "tamu";
 
   return (
-    <div className="min-h-screen bg-[#FAF9F6] text-[#141413] flex flex-col">
+    <div className="min-h-screen bg-[#FDF6F3] text-[#2D161E] flex flex-col">
       <EditorialNav activePath="/dashboard" />
       <main className="flex-1">
         <DashboardClient
